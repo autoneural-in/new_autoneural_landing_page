@@ -1,0 +1,6 @@
+{
+  "name": "AutoNeural Solutions",
+  "description": "AutoNeural Solutions Private Limited builds intelligent AI agents, custom software, business automation, analytics, and cloud platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
