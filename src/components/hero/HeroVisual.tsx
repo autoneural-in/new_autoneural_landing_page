@@ -22,18 +22,18 @@ interface HeroVisualProps {
 }
 
 const VOICE_WAVE_BARS = [
-  { base: 14, peak: 34, color: 'bg-[#18F26A]', delay: 0 },
-  { base: 20, peak: 42, color: 'bg-[#165DFF]', delay: 0.08 },
-  { base: 12, peak: 28, color: 'bg-[#C6E600]', delay: 0.16 },
-  { base: 24, peak: 44, color: 'bg-[#06B6D4]', delay: 0.24 },
-  { base: 16, peak: 36, color: 'bg-[#18F26A]', delay: 0.32 },
-  { base: 26, peak: 46, color: 'bg-[#165DFF]', delay: 0.12 },
-  { base: 14, peak: 32, color: 'bg-[#C6E600]', delay: 0.2 },
-  { base: 22, peak: 40, color: 'bg-[#06B6D4]', delay: 0.28 },
-  { base: 18, peak: 38, color: 'bg-[#165DFF]', delay: 0.05 },
-  { base: 12, peak: 30, color: 'bg-[#18F26A]', delay: 0.18 },
-  { base: 22, peak: 44, color: 'bg-[#C6E600]', delay: 0.26 },
-  { base: 14, peak: 26, color: 'bg-[#06B6D4]', delay: 0.14 },
+  { base: 14, peak: 34, color: 'bg-[#090A0D]', delay: 0 },
+  { base: 20, peak: 42, color: 'bg-[#1D4ED8]', delay: 0.08 },
+  { base: 12, peak: 28, color: 'bg-[#475569]', delay: 0.16 },
+  { base: 24, peak: 44, color: 'bg-[#090A0D]', delay: 0.24 },
+  { base: 16, peak: 36, color: 'bg-[#64748B]', delay: 0.32 },
+  { base: 26, peak: 46, color: 'bg-[#1D4ED8]', delay: 0.12 },
+  { base: 14, peak: 32, color: 'bg-[#090A0D]', delay: 0.2 },
+  { base: 22, peak: 40, color: 'bg-[#475569]', delay: 0.28 },
+  { base: 18, peak: 38, color: 'bg-[#1D4ED8]', delay: 0.05 },
+  { base: 12, peak: 30, color: 'bg-[#090A0D]', delay: 0.18 },
+  { base: 22, peak: 44, color: 'bg-[#64748B]', delay: 0.26 },
+  { base: 14, peak: 26, color: 'bg-[#1D4ED8]', delay: 0.14 },
 ];
 
 export function HeroVisual({ slide }: HeroVisualProps) {
@@ -84,7 +84,7 @@ export function HeroVisual({ slide }: HeroVisualProps) {
     <div
       ref={stageRef}
       style={{ perspective: '1100px' }}
-      className="relative flex-1 rounded-2xl overflow-hidden border border-black/10 bg-white text-[#111111] shadow-[0_24px_60px_-28px_rgba(17,17,17,0.12)] min-h-[470px] sm:min-h-[520px] flex items-center justify-center p-5 sm:p-7"
+      className="relative flex-1 rounded-2xl overflow-hidden border border-black/10 bg-white text-[#090A0D] shadow-[0_24px_60px_-28px_rgba(9,10,13,0.14)] min-h-[460px] sm:min-h-[510px] flex items-center justify-center p-5 sm:p-7"
     >
       <div className="absolute inset-0 ahex-grid-backdrop pointer-events-none" aria-hidden="true" />
 
@@ -107,22 +107,22 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 className="absolute inset-0 w-full h-full pointer-events-none"
                 aria-hidden="true"
               >
-                <path d="M 85 65 Q 180 120 250 200" stroke="#18F26A" strokeOpacity="0.45" strokeWidth="1.8" fill="none" strokeDasharray="5 5" />
-                <path d="M 415 65 Q 320 120 250 200" stroke="#165DFF" strokeOpacity="0.4" strokeWidth="1.8" fill="none" strokeDasharray="5 5" />
-                <path d="M 70 200 L 250 200" stroke="#06B6D4" strokeOpacity="0.45" strokeWidth="1.8" fill="none" strokeDasharray="5 5" />
-                <path d="M 430 200 L 250 200" stroke="#C6E600" strokeOpacity="0.6" strokeWidth="1.8" fill="none" strokeDasharray="5 5" />
-                <path d="M 85 335 Q 180 280 250 200" stroke="#18F26A" strokeOpacity="0.45" strokeWidth="1.8" fill="none" strokeDasharray="5 5" />
-                <path d="M 415 335 Q 320 280 250 200" stroke="#165DFF" strokeOpacity="0.4" strokeWidth="1.8" fill="none" strokeDasharray="5 5" />
-                <circle r="4.5" fill="#18F26A">
+                <path d="M 85 65 Q 180 120 250 200" stroke="#090A0D" strokeOpacity="0.22" strokeWidth="1.6" fill="none" strokeDasharray="5 5" />
+                <path d="M 415 65 Q 320 120 250 200" stroke="#1D4ED8" strokeOpacity="0.32" strokeWidth="1.6" fill="none" strokeDasharray="5 5" />
+                <path d="M 70 200 L 250 200" stroke="#475569" strokeOpacity="0.28" strokeWidth="1.6" fill="none" strokeDasharray="5 5" />
+                <path d="M 430 200 L 250 200" stroke="#090A0D" strokeOpacity="0.22" strokeWidth="1.6" fill="none" strokeDasharray="5 5" />
+                <path d="M 85 335 Q 180 280 250 200" stroke="#1D4ED8" strokeOpacity="0.32" strokeWidth="1.6" fill="none" strokeDasharray="5 5" />
+                <path d="M 415 335 Q 320 280 250 200" stroke="#475569" strokeOpacity="0.28" strokeWidth="1.6" fill="none" strokeDasharray="5 5" />
+                <circle r="4" fill="#090A0D">
                   <animateMotion dur="2.6s" repeatCount="indefinite" path="M 85 65 Q 180 120 250 200" />
                 </circle>
-                <circle r="4.5" fill="#165DFF">
+                <circle r="4" fill="#1D4ED8">
                   <animateMotion dur="2.9s" repeatCount="indefinite" path="M 415 65 Q 320 120 250 200" />
                 </circle>
-                <circle r="4.5" fill="#C6E600">
+                <circle r="4" fill="#475569">
                   <animateMotion dur="3.1s" repeatCount="indefinite" path="M 85 335 Q 180 280 250 200" />
                 </circle>
-                <circle r="4.5" fill="#06B6D4">
+                <circle r="4" fill="#090A0D">
                   <animateMotion dur="2.7s" repeatCount="indefinite" path="M 415 335 Q 320 280 250 200" />
                 </circle>
               </svg>
@@ -133,21 +133,21 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 <div className="relative">
                   <span
                     aria-hidden="true"
-                    className="absolute -inset-4 rounded-3xl border border-[#18F26A]/55 hb-pulse-ring"
+                    className="absolute -inset-4 rounded-3xl border border-[#090A0D]/20 hb-pulse-ring"
                   />
-                  <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-3xl bg-white border-2 border-[#18F26A] shadow-[0_20px_40px_-14px_rgba(24,242,106,0.22)] flex flex-col items-center justify-center text-center px-3">
-                    <span className="w-9 h-9 rounded-xl bg-[#E7FFF0] text-[#04783A] flex items-center justify-center mb-1.5">
+                  <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-3xl glossy-black border border-white/15 flex flex-col items-center justify-center text-center px-3">
+                    <span className="w-9 h-9 rounded-xl bg-white/10 text-[#D6BE96] flex items-center justify-center mb-1.5 border border-white/10">
                       <Sparkles className="w-5 h-5" aria-hidden="true" />
                     </span>
-                    <span className="font-display text-lg font-extrabold tracking-tight text-[#111111]">
+                    <span className="font-display text-lg font-extrabold tracking-tight text-white">
                       AUTONEURAL
                     </span>
-                    <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#165DFF] mt-0.5">
+                    <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#93C5FD] mt-0.5">
                       AI CORE
                     </span>
                   </div>
                 </div>
-                <p className="mt-4 text-xs font-semibold tracking-wide text-[#111111] bg-[#F3F7FC] border border-black/10 px-3.5 py-1.5 rounded-lg shadow-xs">
+                <p className="mt-4 text-xs font-semibold tracking-wide text-[#090A0D] bg-[#F6F8FB] border border-black/10 px-3.5 py-1.5 rounded-lg shadow-xs">
                   Agents · Workflows · Custom Software
                 </p>
               </div>
@@ -169,21 +169,21 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 initial={{ opacity: 0, y: 120, rotate: 0, x: 0 }}
                 animate={{ opacity: 0.96, y: 12, rotate: -7, x: -96 }}
                 transition={{ duration: 0.72, ease: [0.2, 0.8, 0.2, 1] }}
-                className="hidden sm:flex flex-col justify-between w-52 h-64 rounded-2xl bg-[#EEF3FF] text-[#111111] border border-[#165DFF]/25 p-4 shadow-lg absolute z-10"
+                className="hidden sm:flex flex-col justify-between w-52 h-64 rounded-2xl bg-[#EFF4FF] text-[#090A0D] border border-[#1D4ED8]/20 p-4 shadow-lg absolute z-10"
               >
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#165DFF]">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#1D4ED8]">
                     Seafood Export
                   </p>
-                  <p className="font-display text-3xl font-extrabold text-[#111111] tabular-nums mt-2">
+                  <p className="font-display text-3xl font-extrabold text-[#090A0D] tabular-nums mt-2">
                     68%
                   </p>
-                  <p className="text-xs font-semibold text-[#333333] mt-1">
-                    Fewer routine queries reaching team
+                  <p className="text-xs font-semibold text-[#334155] mt-1">
+                    Fewer routine dealer queries
                   </p>
                 </div>
-                <p className="text-[11px] text-[#595959] border-t border-black/10 pt-2">
-                  WhatsApp Business · Live ERP
+                <p className="text-[11px] text-[#64748B] border-t border-black/10 pt-2">
+                  WhatsApp · Live ERP
                 </p>
               </motion.div>
 
@@ -191,20 +191,20 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 initial={{ opacity: 0, y: 120, rotate: 0, x: 0 }}
                 animate={{ opacity: 0.96, y: 12, rotate: 7, x: 96 }}
                 transition={{ duration: 0.72, delay: 0.06, ease: [0.2, 0.8, 0.2, 1] }}
-                className="hidden sm:flex flex-col justify-between w-52 h-64 rounded-2xl bg-[#FCFFE0] text-[#111111] border border-[#C6E600]/65 p-4 shadow-lg absolute z-10"
+                className="hidden sm:flex flex-col justify-between w-52 h-64 rounded-2xl glossy-black text-white border border-white/15 p-4 shadow-lg absolute z-10"
               >
                 <div>
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-[#526600]">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-[#D6BE96]">
                     Real Estate CRM
                   </p>
-                  <p className="font-display text-3xl font-extrabold text-[#111111] tabular-nums mt-2">
+                  <p className="font-display text-3xl font-extrabold text-white tabular-nums mt-2">
                     &lt;60s
                   </p>
-                  <p className="text-xs font-semibold text-[#333333] mt-1">
-                    First response across all channels
+                  <p className="text-xs font-semibold text-neutral-300 mt-1">
+                    First response across channels
                   </p>
                 </div>
-                <p className="text-[11px] text-[#595959] border-t border-black/10 pt-2">
+                <p className="text-[11px] text-neutral-400 border-t border-white/10 pt-2">
                   Portals · Instagram · Web
                 </p>
               </motion.div>
@@ -213,29 +213,28 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 initial={{ opacity: 0, y: 140, scale: 0.94 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 transition={{ duration: 0.76, delay: 0.12, ease: [0.2, 0.8, 0.2, 1] }}
-                className="relative z-20 w-64 sm:w-72 rounded-2xl bg-white text-[#111111] border border-[#18F26A]/65 p-5 shadow-[0_24px_50px_-14px_rgba(17,17,17,0.18)] space-y-4"
+                className="relative z-20 w-64 sm:w-72 rounded-2xl bg-white text-[#090A0D] border border-black/15 p-5 shadow-[0_24px_50px_-14px_rgba(9,10,13,0.22)] space-y-4"
               >
                 <div className="flex items-center justify-between pb-3 border-b border-black/10">
-                  <span className="font-display text-xs font-bold uppercase tracking-[0.12em] text-[#04783A]">
+                  <span className="font-display text-xs font-bold uppercase tracking-[0.12em] text-[#090A0D]">
                     Verified Case
                   </span>
-                  <span className="text-xs font-bold text-[#165DFF]">Healthcare AI</span>
+                  <span className="text-xs font-bold text-[#1D4ED8]">Healthcare AI</span>
                 </div>
                 <div>
-                  <span className="font-display text-4xl font-extrabold text-[#111111] tabular-nums">
+                  <span className="font-display text-4xl font-extrabold text-[#090A0D] tabular-nums">
                     92%
                   </span>
-                  <p className="text-sm font-bold text-[#111111] mt-1">
-                    Supplier Invoices Auto-Matched
+                  <p className="text-sm font-bold text-[#090A0D] mt-1">
+                    Invoices Auto-Matched
                   </p>
-                  <p className="text-xs text-[#4A4A4A] mt-2 leading-relaxed">
-                    Extracts email PDF line items, reconciles purchase orders, and queues only
-                    genuine exceptions for finance review.
+                  <p className="text-xs text-[#475569] mt-2 leading-relaxed">
+                    Extracts supplier PDFs, reconciles purchase orders, and escalates exceptions.
                   </p>
                 </div>
-                <div className="pt-3 border-t border-black/10 flex items-center justify-between text-xs font-semibold text-[#165DFF]">
+                <div className="pt-3 border-t border-black/10 flex items-center justify-between text-xs font-semibold text-[#1D4ED8]">
                   <span>Document AI + ERP</span>
-                  <CheckCircle2 className="w-4 h-4 text-[#04783A]" aria-hidden="true" />
+                  <CheckCircle2 className="w-4 h-4 text-[#090A0D]" aria-hidden="true" />
                 </div>
               </motion.div>
             </motion.div>
@@ -257,35 +256,35 @@ export function HeroVisual({ slide }: HeroVisualProps) {
               >
                 <path
                   d="M 120 96 C 120 155, 240 135, 240 190"
-                  stroke="#165DFF"
-                  strokeOpacity="0.32"
+                  stroke="#1D4ED8"
+                  strokeOpacity="0.28"
                   strokeWidth="2"
                   strokeDasharray="4 4"
                   fill="none"
                 />
                 <path
                   d="M 360 96 C 360 155, 240 135, 240 190"
-                  stroke="#059669"
-                  strokeOpacity="0.38"
+                  stroke="#090A0D"
+                  strokeOpacity="0.25"
                   strokeWidth="2"
                   strokeDasharray="4 4"
                   fill="none"
                 />
                 <path
                   d="M 240 190 L 240 284"
-                  stroke="#0284C7"
-                  strokeOpacity="0.38"
+                  stroke="#475569"
+                  strokeOpacity="0.3"
                   strokeWidth="2"
                   strokeDasharray="4 4"
                   fill="none"
                 />
-                <circle r="4.5" fill="#165DFF">
+                <circle r="4" fill="#1D4ED8">
                   <animateMotion dur="2.1s" repeatCount="indefinite" path="M 120 96 C 120 155, 240 135, 240 190" />
                 </circle>
-                <circle r="4.5" fill="#18F26A">
+                <circle r="4" fill="#090A0D">
                   <animateMotion dur="2.3s" repeatCount="indefinite" path="M 360 96 C 360 155, 240 135, 240 190" />
                 </circle>
-                <circle r="4.5" fill="#C6E600">
+                <circle r="4" fill="#475569">
                   <animateMotion dur="1.8s" repeatCount="indefinite" path="M 240 190 L 240 284" />
                 </circle>
               </svg>
@@ -295,21 +294,21 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                   initial={{ opacity: 0, x: -34, rotate: -2 }}
                   animate={{ opacity: 1, x: 0, rotate: 0 }}
                   transition={{ delay: 0.08, duration: 0.55, ease: [0.2, 0.8, 0.2, 1] }}
-                  className="rounded-2xl bg-white border border-[#165DFF]/25 p-4 shadow-md"
+                  className="rounded-2xl bg-white border border-black/12 p-4 shadow-md"
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <span className="w-8 h-8 rounded-lg bg-[#EEF3FF] text-[#165DFF] flex items-center justify-center">
+                    <span className="w-8 h-8 rounded-lg bg-[#EFF4FF] text-[#1D4ED8] flex items-center justify-center">
                       <Users className="w-4 h-4" aria-hidden="true" />
                     </span>
-                    <span className="font-display text-sm font-extrabold text-[#165DFF] tabular-nums">
+                    <span className="font-display text-sm font-extrabold text-[#1D4ED8] tabular-nums">
                       &lt;60s Route
                     </span>
                   </div>
-                  <p className="font-display text-sm font-bold text-[#111111] mt-2.5">
+                  <p className="font-display text-sm font-bold text-[#090A0D] mt-2.5">
                     CRM Lead Engine
                   </p>
-                  <p className="text-xs text-[#595959] mt-0.5">
-                    Auto-scores web, portal &amp; social leads
+                  <p className="text-xs text-[#475569] mt-0.5">
+                    Auto-scores web &amp; social leads
                   </p>
                   <div className="mt-2.5 h-1.5 w-full rounded-full bg-black/5 overflow-hidden">
                     <motion.div
@@ -317,7 +316,7 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                       animate={{ scaleX: 0.92 }}
                       transition={{ duration: 0.9, delay: 0.25, ease: 'easeOut' }}
                       style={{ transformOrigin: 'left' }}
-                      className="h-full bg-[#165DFF] rounded-full"
+                      className="h-full bg-[#1D4ED8] rounded-full"
                     />
                   </div>
                 </motion.div>
@@ -326,21 +325,21 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                   initial={{ opacity: 0, x: 34, rotate: 2 }}
                   animate={{ opacity: 1, x: 0, rotate: 0 }}
                   transition={{ delay: 0.16, duration: 0.55, ease: [0.2, 0.8, 0.2, 1] }}
-                  className="rounded-2xl bg-white border border-[#18F26A]/45 p-4 shadow-md"
+                  className="rounded-2xl bg-white border border-black/12 p-4 shadow-md"
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <span className="w-8 h-8 rounded-lg bg-[#E7FFF0] text-[#04783A] flex items-center justify-center">
+                    <span className="w-8 h-8 rounded-lg glossy-black text-white flex items-center justify-center">
                       <FileSpreadsheet className="w-4 h-4" aria-hidden="true" />
                     </span>
-                    <span className="font-display text-sm font-extrabold text-[#04783A] tabular-nums">
+                    <span className="font-display text-sm font-extrabold text-[#090A0D] tabular-nums">
                       6 hrs saved
                     </span>
                   </div>
-                  <p className="font-display text-sm font-bold text-[#111111] mt-2.5">
+                  <p className="font-display text-sm font-bold text-[#090A0D] mt-2.5">
                     Live Fleet &amp; ERP Sync
                   </p>
-                  <p className="text-xs text-[#595959] mt-0.5">
-                    Unified dispatch, stock &amp; GST billing
+                  <p className="text-xs text-[#475569] mt-0.5">
+                    Unified dispatch, stock &amp; billing
                   </p>
                   <div className="mt-2.5 h-1.5 w-full rounded-full bg-black/5 overflow-hidden">
                     <motion.div
@@ -348,7 +347,7 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                       animate={{ scaleX: 1 }}
                       transition={{ duration: 0.9, delay: 0.35, ease: 'easeOut' }}
                       style={{ transformOrigin: 'left' }}
-                      className="h-full bg-[#18F26A] rounded-full"
+                      className="h-full bg-[#090A0D] rounded-full"
                     />
                   </div>
                 </motion.div>
@@ -358,22 +357,22 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ delay: 0.24, duration: 0.5, ease: [0.2, 0.8, 0.2, 1] }}
-                className="relative z-20 mx-auto w-full max-w-sm rounded-2xl bg-white border-2 border-[#18F26A] px-5 py-3.5 shadow-xl hb-drift flex items-center justify-between gap-3"
+                className="relative z-20 mx-auto w-full max-w-sm rounded-2xl glossy-black border border-white/15 px-5 py-3.5 shadow-xl hb-drift flex items-center justify-between gap-3"
               >
                 <div className="flex items-center gap-3">
-                  <span className="w-9 h-9 rounded-xl bg-[#F3F7FC] border border-black/10 text-[#165DFF] flex items-center justify-center">
+                  <span className="w-9 h-9 rounded-xl bg-white/10 border border-white/15 text-[#93C5FD] flex items-center justify-center">
                     <Layers className="w-4 h-4" aria-hidden="true" />
                   </span>
                   <div>
-                    <p className="font-display text-xs font-extrabold uppercase tracking-wider text-[#0284C7]">
+                    <p className="font-display text-xs font-extrabold uppercase tracking-wider text-[#D6BE96]">
                       Unified Platform Bus
                     </p>
-                    <p className="text-xs font-semibold text-[#111111]">
-                      APIs · Webhooks · Role Permissions
+                    <p className="text-xs font-semibold text-white">
+                      APIs · Webhooks · Role Access
                     </p>
                   </div>
                 </div>
-                <span className="text-xs font-extrabold text-[#04783A] bg-[#E7FFF0] px-2 py-1 rounded-md tabular-nums">
+                <span className="text-xs font-bold text-[#090A0D] bg-white px-2 py-1 rounded-md tabular-nums">
                   100% Sync
                 </span>
               </motion.div>
@@ -382,22 +381,22 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.32, duration: 0.55, ease: [0.2, 0.8, 0.2, 1] }}
-                className="relative z-10 rounded-2xl bg-white border border-[#C6E600]/65 p-4 shadow-md flex items-center justify-between gap-4"
+                className="relative z-10 rounded-2xl bg-white border border-black/12 p-4 shadow-md flex items-center justify-between gap-4"
               >
                 <div className="flex items-center gap-3 min-w-0">
-                  <span className="w-9 h-9 rounded-xl bg-[#FCFFE0] text-[#526600] flex items-center justify-center shrink-0">
+                  <span className="w-9 h-9 rounded-xl bg-[#F1F5F9] text-[#090A0D] flex items-center justify-center shrink-0">
                     <TabletSmartphone className="w-4 h-4" aria-hidden="true" />
                   </span>
                   <div className="min-w-0">
-                    <p className="font-display text-sm font-bold text-[#111111] truncate">
-                      Shop-Floor Offline Inspection Portal
+                    <p className="font-display text-sm font-bold text-[#090A0D] truncate">
+                      Offline Inspection Portal
                     </p>
-                    <p className="text-xs text-[#595959] truncate">
-                      Photo capture · Instant defect escalation · Cloud DevOps
+                    <p className="text-xs text-[#475569] truncate">
+                      Photo capture · Instant escalation · Cloud DevOps
                     </p>
                   </div>
                 </div>
-                <span className="font-display text-sm font-extrabold text-[#526600] bg-[#FCFFE0] px-2.5 py-1 rounded-md tabular-nums shrink-0">
+                <span className="font-display text-xs font-bold text-white glossy-black px-2.5 py-1 rounded-md tabular-nums shrink-0">
                   0 paper
                 </span>
               </motion.div>
@@ -417,28 +416,28 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 initial={{ opacity: 0, y: -16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.08, duration: 0.45 }}
-                className="rounded-2xl bg-white border border-black/10 p-4 shadow-lg"
+                className="rounded-2xl bg-white border border-black/12 p-4 shadow-lg"
               >
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <span className="relative w-10 h-10 rounded-xl bg-[#18F26A] text-[#0A0E12] flex items-center justify-center shrink-0">
+                    <span className="relative w-10 h-10 rounded-xl glossy-black text-white flex items-center justify-center shrink-0">
                       <Mic className="w-5 h-5" aria-hidden="true" />
                     </span>
                     <div>
-                      <p className="font-display text-sm font-bold text-[#111111]">
-                        Voice AI &amp; Live Qualification
+                      <p className="font-display text-sm font-bold text-[#090A0D]">
+                        Voice AI Qualification
                       </p>
-                      <p className="text-xs text-[#595959]">Speech AI · RAG Knowledge Grounding</p>
+                      <p className="text-xs text-[#475569]">Speech AI · RAG Grounding</p>
                     </div>
                   </div>
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#04783A]">
+                  <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#1D4ED8]">
                     <Radio className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>24/7 Active</span>
                   </span>
                 </div>
 
                 <div
-                  className="mt-4 h-11 rounded-xl bg-[#F3F7FC] border border-black/10 px-4 flex items-center justify-between gap-1.5"
+                  className="mt-4 h-11 rounded-xl bg-[#F6F8FB] border border-black/10 px-4 flex items-center justify-between gap-1.5"
                   aria-hidden="true"
                 >
                   {VOICE_WAVE_BARS.map((bar, idx) => (
@@ -463,21 +462,21 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                 initial={{ opacity: 0, x: -24 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.18, duration: 0.45 }}
-                className="rounded-2xl bg-white border border-[#165DFF]/25 p-4 shadow-md relative overflow-hidden"
+                className="rounded-2xl bg-white border border-black/12 p-4 shadow-md relative overflow-hidden"
               >
                 <div className="h-1 w-full rounded-full hb-shimmer mb-2.5" aria-hidden="true" />
                 <div className="flex items-center justify-between text-[11px] font-bold">
-                  <span className="text-[#165DFF] flex items-center gap-1.5">
+                  <span className="text-[#1D4ED8] flex items-center gap-1.5">
                     <Cpu className="w-3.5 h-3.5" aria-hidden="true" />
-                    AutoNeural Agent Transcript
+                    Agent Summary
                   </span>
-                  <span className="text-[#04783A] bg-[#E7FFF0] px-2 py-0.5 rounded">
+                  <span className="text-white glossy-black px-2 py-0.5 rounded">
                     High Intent
                   </span>
                 </div>
-                <p className="text-xs sm:text-sm text-[#111111] mt-1.5 leading-relaxed">
-                  &ldquo;Qualified dealer ERP scope, retrieved pricing band via RAG, and booked
-                  Tuesday discovery slot.&rdquo;
+                <p className="text-xs sm:text-sm text-[#090A0D] mt-1.5 leading-relaxed">
+                  &ldquo;Qualified ERP scope, shared approved pricing, and booked Tuesday discovery
+                  call.&rdquo;
                 </p>
               </motion.div>
 
@@ -486,15 +485,15 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.28, duration: 0.45 }}
-                  className="rounded-2xl bg-white border border-black/10 p-3.5 shadow-md flex items-center gap-3"
+                  className="rounded-2xl bg-white border border-black/12 p-3.5 shadow-md flex items-center gap-3"
                 >
                   <svg viewBox="0 0 44 44" className="w-11 h-11 shrink-0" aria-hidden="true">
-                    <circle cx="22" cy="22" r="18" stroke="#E5E7EB" strokeWidth="4" fill="none" />
+                    <circle cx="22" cy="22" r="18" stroke="#E2E8F0" strokeWidth="4" fill="none" />
                     <motion.circle
                       cx="22"
                       cy="22"
                       r="18"
-                      stroke="#18F26A"
+                      stroke="#090A0D"
                       strokeWidth="4"
                       strokeLinecap="round"
                       fill="none"
@@ -505,10 +504,10 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                     />
                   </svg>
                   <div>
-                    <p className="font-display text-lg font-extrabold text-[#111111] tabular-nums leading-none">
+                    <p className="font-display text-lg font-extrabold text-[#090A0D] tabular-nums leading-none">
                       94%
                     </p>
-                    <p className="text-[11px] font-medium text-[#595959] mt-1">Match Accuracy</p>
+                    <p className="text-[11px] font-medium text-[#475569] mt-1">Match Accuracy</p>
                   </div>
                 </motion.div>
 
@@ -516,13 +515,13 @@ export function HeroVisual({ slide }: HeroVisualProps) {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.34, duration: 0.45 }}
-                  className="rounded-2xl bg-[#EEF3FF] border border-[#165DFF]/25 p-3.5 shadow-md flex flex-col justify-between"
+                  className="rounded-2xl bg-[#EFF4FF] border border-[#1D4ED8]/20 p-3.5 shadow-md flex flex-col justify-between"
                 >
-                  <div className="flex items-center justify-between text-[#165DFF]">
+                  <div className="flex items-center justify-between text-[#1D4ED8]">
                     <Activity className="w-4 h-4" aria-hidden="true" />
-                    <ShieldCheck className="w-4 h-4 text-[#04783A]" aria-hidden="true" />
+                    <ShieldCheck className="w-4 h-4 text-[#090A0D]" aria-hidden="true" />
                   </div>
-                  <span className="mt-2 inline-flex items-center justify-center px-2.5 py-1.5 rounded-lg bg-[#18F26A] text-[#0A0E12] text-xs font-extrabold hb-press">
+                  <span className="mt-2 inline-flex items-center justify-center px-2.5 py-1.5 rounded-lg glossy-black text-xs font-semibold hb-press">
                     Booked in CRM
                   </span>
                 </motion.div>

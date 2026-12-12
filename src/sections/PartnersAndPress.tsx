@@ -6,14 +6,14 @@ export function PartnersAndPress() {
   return (
     <section
       id="partners"
-      className="py-16 sm:py-20 bg-[#F3F7FC] border-b border-black/10 text-[#111111]"
+      className="py-16 sm:py-20 bg-[#F6F8FB] border-b border-black/10 text-[#090A0D]"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#165DFF]">
-            Ecosystem &amp; Partner Credentials
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#475569]">
+            Ecosystem Credentials
           </p>
-          <h2 className="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#111111]">
+          <h2 className="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#090A0D]">
             Trusted Platforms &amp; Verified Partnerships
           </h2>
         </div>
@@ -28,7 +28,7 @@ export function PartnersAndPress() {
           <motion.div
             data-partner-card
             whileHover={{ y: -4 }}
-            className="rounded-2xl bg-white border border-black/10 hover:border-[#4285F4]/50 p-6 flex flex-col items-center justify-center text-center shadow-xs transition-colors"
+            className="rounded-2xl bg-white border border-black/10 hover:border-[#090A0D] p-6 flex flex-col items-center justify-center text-center shadow-xs transition-colors"
           >
             <div className="flex items-center gap-3" role="img" aria-label="Google Partner logo">
               <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
@@ -58,14 +58,14 @@ export function PartnersAndPress() {
                 </span>
               </div>
             </div>
-            <p className="mt-3 text-xs text-[#595959]">Cloud, Search &amp; Performance Ads</p>
+            <p className="mt-3 text-xs text-[#64748B]">Cloud, Search &amp; Performance Ads</p>
           </motion.div>
 
           {/* 2. Meta Business Partner */}
           <motion.div
             data-partner-card
             whileHover={{ y: -4 }}
-            className="rounded-2xl bg-white border border-black/10 hover:border-[#0081FB]/50 p-6 flex flex-col items-center justify-center text-center shadow-xs transition-colors"
+            className="rounded-2xl bg-white border border-black/10 hover:border-[#090A0D] p-6 flex flex-col items-center justify-center text-center shadow-xs transition-colors"
           >
             <div className="flex items-center gap-3" role="img" aria-label="Meta Partner logo">
               <svg width="38" height="28" viewBox="0 0 48 32" fill="none" aria-hidden="true">
@@ -78,7 +78,7 @@ export function PartnersAndPress() {
                 />
               </svg>
               <div className="text-left leading-tight">
-                <span className="block font-display text-lg font-bold tracking-tight text-[#111111]">
+                <span className="block font-display text-lg font-bold tracking-tight text-[#090A0D]">
                   Meta
                 </span>
                 <span className="block text-xs font-bold uppercase tracking-[0.1em] text-[#0081FB]">
@@ -86,14 +86,14 @@ export function PartnersAndPress() {
                 </span>
               </div>
             </div>
-            <p className="mt-3 text-xs text-[#595959]">WhatsApp Business API &amp; Growth</p>
+            <p className="mt-3 text-xs text-[#64748B]">WhatsApp API &amp; Growth</p>
           </motion.div>
 
           {/* 3. Clutch Premier Verified */}
           <motion.div
             data-partner-card
             whileHover={{ y: -4 }}
-            className="rounded-2xl bg-white border border-black/10 hover:border-[#18F26A]/65 p-6 flex flex-col items-center justify-center text-center shadow-xs transition-colors"
+            className="rounded-2xl bg-white border border-black/10 hover:border-[#090A0D] p-6 flex flex-col items-center justify-center text-center shadow-xs transition-colors"
           >
             <div
               className="flex items-center gap-3"
@@ -108,13 +108,14 @@ export function PartnersAndPress() {
                   strokeWidth="3.2"
                   strokeLinecap="round"
                 />
-                <circle cx="24" cy="18" r="2.6" fill="#18F26A" />
+                <circle cx="24" cy="18" r="2.6" fill="#090A0D" />
+                <circle cx="24" cy="18" r="2" fill="#D6BE96" />
               </svg>
               <div className="text-left leading-tight">
                 <span className="block font-display text-lg font-extrabold tracking-tight text-[#17313B]">
                   Clutch
                 </span>
-                <span className="block text-[11px] font-bold uppercase tracking-[0.1em] text-[#04783A]">
+                <span className="block text-[11px] font-bold uppercase tracking-[0.1em] text-[#090A0D]">
                   Premier Verified
                 </span>
               </div>
@@ -123,7 +124,7 @@ export function PartnersAndPress() {
               {[1, 2, 3, 4, 5].map((n) => (
                 <Star
                   key={n}
-                  className="w-3.5 h-3.5 fill-[#F59E0B] text-[#F59E0B]"
+                  className="w-3.5 h-3.5 fill-[#B5925B] text-[#B5925B]"
                   aria-hidden="true"
                 />
               ))}
@@ -134,7 +135,7 @@ export function PartnersAndPress() {
           <motion.div
             data-partner-card
             whileHover={{ y: -4 }}
-            className="rounded-2xl bg-white border border-black/10 hover:border-[#FF7A59]/50 p-6 flex flex-col items-center justify-center text-center shadow-xs transition-colors"
+            className="rounded-2xl bg-white border border-black/10 hover:border-[#090A0D] p-6 flex flex-col items-center justify-center text-center shadow-xs transition-colors"
           >
             <div className="flex items-center gap-3" role="img" aria-label="HubSpot Partner logo">
               <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
@@ -155,13 +156,13 @@ export function PartnersAndPress() {
                 </span>
               </div>
             </div>
-            <p className="mt-3 text-xs text-[#595959]">CRM Integration &amp; RevOps Automation</p>
+            <p className="mt-3 text-xs text-[#64748B]">CRM &amp; RevOps Automation</p>
           </motion.div>
         </ScrollReveal>
 
         {/* Featured on Dailyhunt */}
         <div className="mt-12 pt-10 border-t border-black/10 flex flex-col items-center justify-center text-center">
-          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#595959]">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#64748B]">
             Featured On
           </p>
 
@@ -172,14 +173,7 @@ export function PartnersAndPress() {
             aria-label="Featured on Dailyhunt logo"
           >
             <svg width="42" height="42" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-              <rect width="44" height="44" rx="11" fill="#111111" />
-              <rect x="3" y="3" width="38" height="38" rx="9" fill="url(#dhGrad)" opacity="0.16" />
-              <defs>
-                <linearGradient id="dhGrad" x1="0" y1="0" x2="44" y2="44">
-                  <stop offset="0%" stopColor="#FF6B00" />
-                  <stop offset="100%" stopColor="#FF9E2C" />
-                </linearGradient>
-              </defs>
+              <rect width="44" height="44" rx="11" fill="#090A0D" />
               <text
                 x="22"
                 y="29"
@@ -194,10 +188,10 @@ export function PartnersAndPress() {
               </text>
             </svg>
             <div className="text-left leading-tight">
-              <span className="block font-display text-2xl font-extrabold tracking-tight text-[#111111]">
+              <span className="block font-display text-2xl font-extrabold tracking-tight text-[#090A0D]">
                 daily<span className="text-[#FF6B00]">hunt</span>
               </span>
-              <span className="block text-[11px] font-semibold uppercase tracking-[0.1em] text-[#595959]">
+              <span className="block text-[11px] font-semibold uppercase tracking-[0.1em] text-[#64748B]">
                 Featured Technology Coverage
               </span>
             </div>

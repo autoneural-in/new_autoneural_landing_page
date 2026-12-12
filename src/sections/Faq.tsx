@@ -13,11 +13,11 @@ export function Faq() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5">
             <SectionHeader
-              eyebrow="Questions, Answered"
+              eyebrow="FAQ"
               eyebrowAccent="blue"
               title="Clear Answers Before You Start."
               highlightWord="Before You Start."
-              description="Direct answers on AutoNeural services, AI agent scope, custom software engagements, timelines, and ongoing support."
+              description="Fast answers on scope, AI agents, timelines, and support."
             />
           </div>
 
@@ -32,12 +32,12 @@ export function Faq() {
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
                     className="w-full py-5 flex items-center justify-between gap-4 text-left group cursor-pointer"
                   >
-                    <span className="font-display text-base sm:text-lg font-bold text-[#111111] group-hover:text-[#04783A] transition-colors">
+                    <span className="font-display text-base sm:text-lg font-bold text-[#090A0D] group-hover:text-[#1D4ED8] transition-colors">
                       {faq.question}
                     </span>
                     <ChevronDown
-                      className={`w-5 h-5 shrink-0 text-[#595959] transition-transform duration-200 ${
-                        isOpen ? 'rotate-180 text-[#04783A]' : ''
+                      className={`w-5 h-5 shrink-0 text-[#64748B] transition-transform duration-200 ${
+                        isOpen ? 'rotate-180 text-[#090A0D]' : ''
                       }`}
                       aria-hidden="true"
                     />
@@ -51,7 +51,7 @@ export function Faq() {
                         transition={{ duration: 0.24, ease: [0.2, 0.8, 0.2, 1] }}
                         className="overflow-hidden"
                       >
-                        <div className="pb-5 pr-8 text-sm sm:text-base text-[#4A4A4A] leading-relaxed">
+                        <div className="pb-5 pr-8 text-sm sm:text-base text-[#475569] leading-relaxed">
                           {faq.answer}
                         </div>
                       </motion.div>

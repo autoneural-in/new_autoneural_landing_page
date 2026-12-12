@@ -16,34 +16,34 @@ const PILLAR_PALETTES: Record<
   { codeText: string; hoverBorder: string; topBar: string; tint: string }
 > = {
   'ai-automation': {
-    codeText: 'text-[#04783A]',
-    hoverBorder: 'hover:border-[#18F26A]',
-    topBar: 'bg-[#18F26A]',
-    tint: 'bg-[#E7FFF0]',
+    codeText: 'text-[#090A0D]',
+    hoverBorder: 'hover:border-[#090A0D]',
+    topBar: 'bg-[#090A0D]',
+    tint: 'bg-[#EEF2F6]',
   },
   engineering: {
-    codeText: 'text-[#165DFF]',
-    hoverBorder: 'hover:border-[#165DFF]',
-    topBar: 'bg-[#165DFF]',
-    tint: 'bg-[#EEF3FF]',
+    codeText: 'text-[#1D4ED8]',
+    hoverBorder: 'hover:border-[#1D4ED8]',
+    topBar: 'bg-[#1D4ED8]',
+    tint: 'bg-[#EFF4FF]',
   },
   'growth-marketing': {
-    codeText: 'text-[#6D28D9]',
-    hoverBorder: 'hover:border-[#6D28D9]',
-    topBar: 'bg-[#6D28D9]',
-    tint: 'bg-[#F3EEFF]',
+    codeText: 'text-[#334155]',
+    hoverBorder: 'hover:border-[#334155]',
+    topBar: 'bg-[#334155]',
+    tint: 'bg-[#F1F5F9]',
   },
   'planning-operations': {
-    codeText: 'text-[#0284C7]',
-    hoverBorder: 'hover:border-[#06B6D4]',
-    topBar: 'bg-[#06B6D4]',
-    tint: 'bg-[#E6FAFF]',
+    codeText: 'text-[#1E3A8A]',
+    hoverBorder: 'hover:border-[#1E3A8A]',
+    topBar: 'bg-[#1E3A8A]',
+    tint: 'bg-[#EFF4FF]',
   },
   'advisory-assurance': {
-    codeText: 'text-[#526600]',
-    hoverBorder: 'hover:border-[#C6E600]',
-    topBar: 'bg-[#E2FF1A]',
-    tint: 'bg-[#FCFFE0]',
+    codeText: 'text-[#7C6238]',
+    hoverBorder: 'hover:border-[#9A7B4F]',
+    topBar: 'bg-[#9A7B4F]',
+    tint: 'bg-[#FBF8F3]',
   },
 };
 
@@ -72,7 +72,7 @@ export function Services({
   };
 
   return (
-    <section id="services" className="py-20 sm:py-24 bg-[#F3F7FC] border-b border-black/10">
+    <section id="services" className="py-20 sm:py-24 bg-[#F6F8FB] border-b border-black/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <motion.div
@@ -82,23 +82,22 @@ export function Services({
             transition={{ duration: 0.55, ease: [0.2, 0.8, 0.2, 1] }}
             className="max-w-3xl"
           >
-            <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#04783A]">
-              Complete Service Catalogue · 21 Specialised Capabilities
+            <p className="text-xs font-semibold tracking-[0.16em] uppercase text-[#475569]">
+              Service Catalogue · 21 Specialised Capabilities
             </p>
-            <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-[-0.025em] leading-[1.15] text-[#111111] text-balance">
+            <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-[-0.025em] leading-[1.18] text-[#090A0D] text-balance">
               Everything Your Business Needs,{' '}
-              <span className="bg-gradient-to-r from-[#E7FFF0] via-[#E0F9FF] to-[#FCFFE0] text-[#04783A] px-2.5 py-0.5 rounded-md border border-[#18F26A]/50">
+              <span className="glossy-black text-white px-3 py-0.5 rounded-lg inline-block">
                 Engineered
               </span>{' '}
               Under{' '}
-              <span className="bg-gradient-to-r from-[#059669] via-[#06B6D4] to-[#165DFF] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#090A0D] via-[#1E3A8A] to-[#1D4ED8] bg-clip-text text-transparent">
                 One Roof.
               </span>
             </h2>
-            <p className="mt-4 text-base sm:text-lg text-[#4A4A4A] leading-relaxed">
-              Pick a business area below to explore plain-English outcomes, key deliverables, and
-              dedicated capability pages across all{' '}
-              <span className="font-bold text-[#0A0E12] bg-gradient-to-r from-[#18F26A]/35 via-[#06B6D4]/25 to-[#E2FF1A]/45 px-2 py-0.5 rounded">
+            <p className="mt-4 text-base sm:text-lg text-[#475569] leading-relaxed">
+              Pick a practice below to view outcomes and deliverables across all{' '}
+              <span className="font-semibold text-white glossy-black px-2 py-0.5 rounded text-sm">
                 21 services
               </span>
               .
@@ -111,7 +110,7 @@ export function Services({
             </label>
             <div className="relative">
               <Search
-                className="w-4 h-4 text-[#595959] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                className="w-4 h-4 text-[#64748B] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                 aria-hidden="true"
               />
               <input
@@ -120,7 +119,7 @@ export function Services({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Find a service (e.g. CRM, ERP, SEO)..."
-                className="w-full pl-10 pr-4 py-2.5 rounded-lg bg-white border border-black/15 text-sm text-[#111111] placeholder:text-[#666666] focus:outline-none focus:border-[#165DFF]"
+                className="w-full pl-10 pr-4 py-2.5 rounded-lg bg-white border border-black/15 text-sm text-[#090A0D] placeholder:text-[#94A3B8] focus:outline-none focus:border-[#090A0D]"
               />
             </div>
           </div>
@@ -145,25 +144,27 @@ export function Services({
                 onClick={() => onCategoryChange(selected ? 'all' : category.id)}
                 className={`relative overflow-hidden text-left rounded-xl p-4 border transition-colors flex flex-col justify-between cursor-pointer ${
                   selected
-                    ? 'bg-[#111111] text-white border-[#111111] shadow-md'
-                    : `bg-white text-[#111111] border-black/10 ${palette.hoverBorder}`
+                    ? 'glossy-black text-white border-[#090A0D]'
+                    : `bg-white text-[#090A0D] border-black/10 ${palette.hoverBorder}`
                 }`}
               >
                 <span
                   aria-hidden="true"
-                  className={`absolute top-0 inset-x-0 h-[3px] ${palette.topBar}`}
+                  className={`absolute top-0 inset-x-0 h-[2px] ${
+                    selected ? 'bg-white/40' : palette.topBar
+                  }`}
                 />
                 <div className="flex items-center justify-between gap-2 pt-1">
                   <span
                     className={`text-[11px] font-bold uppercase tracking-[0.12em] ${
-                      selected ? 'text-[#E2FF1A]' : palette.codeText
+                      selected ? 'text-[#CBD5E1]' : palette.codeText
                     }`}
                   >
                     {category.code}
                   </span>
                   <span
                     className={`font-display text-sm font-extrabold tabular-nums px-2 py-0.5 rounded-md ${
-                      selected ? 'bg-[#18F26A] text-[#0A0E12]' : `${palette.tint} text-[#111111]`
+                      selected ? 'bg-white text-[#090A0D]' : `${palette.tint} text-[#090A0D]`
                     }`}
                   >
                     {count}
@@ -173,7 +174,7 @@ export function Services({
                   <p className="font-display text-sm font-bold">{category.title}</p>
                   <p
                     className={`mt-1 text-xs leading-snug ${
-                      selected ? 'text-neutral-300' : 'text-[#555555]'
+                      selected ? 'text-neutral-300' : 'text-[#64748B]'
                     }`}
                   >
                     {category.quickSummary}
@@ -194,10 +195,10 @@ export function Services({
             role="tab"
             aria-selected={activeCategory === 'all'}
             onClick={() => onCategoryChange('all')}
-            className={`px-4 py-2 rounded-lg text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+            className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
               activeCategory === 'all'
-                ? 'bg-[#111111] text-white'
-                : 'bg-white border border-black/10 text-[#333333] hover:border-[#18F26A] hover:text-[#04783A]'
+                ? 'glossy-black text-white'
+                : 'bg-white border border-black/10 text-[#334155] hover:border-[#090A0D] hover:text-[#090A0D]'
             }`}
           >
             All Services ({ALL_SERVICES.length})
@@ -213,10 +214,10 @@ export function Services({
                 role="tab"
                 aria-selected={selected}
                 onClick={() => onCategoryChange(category.id)}
-                className={`px-4 py-2 rounded-lg text-sm font-bold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                   selected
-                    ? 'bg-[#18F26A] text-[#0A0E12]'
-                    : 'bg-white border border-black/10 text-[#333333] hover:border-[#165DFF] hover:text-[#165DFF]'
+                    ? 'glossy-black text-white'
+                    : 'bg-white border border-black/10 text-[#334155] hover:border-[#090A0D] hover:text-[#090A0D]'
                 }`}
               >
                 {category.title} ({count})
@@ -227,11 +228,11 @@ export function Services({
 
         {visibleServices.length === 0 ? (
           <div className="mt-12 rounded-2xl bg-white border border-black/10 p-10 text-center">
-            <p className="font-display text-lg font-bold text-[#111111]">
+            <p className="font-display text-lg font-bold text-[#090A0D]">
               No matching services found for &ldquo;{searchQuery}&rdquo;
             </p>
-            <p className="mt-2 text-sm text-[#555555]">
-              Clear the search filter or switch categories to inspect all 21 capabilities.
+            <p className="mt-2 text-sm text-[#64748B]">
+              Reset filters to inspect all 21 capabilities.
             </p>
             <button
               type="button"
@@ -239,9 +240,9 @@ export function Services({
                 setSearchQuery('');
                 onCategoryChange('all');
               }}
-              className="mt-5 px-5 py-2.5 rounded-lg bg-[#18F26A] text-[#0A0E12] text-sm font-bold hover:bg-[#E2FF1A] transition-colors cursor-pointer"
+              className="mt-5 px-5 py-2.5 rounded-lg glossy-black text-sm font-semibold transition-all cursor-pointer"
             >
-              Reset Service Filters
+              Reset Filters
             </button>
           </div>
         ) : (
@@ -259,11 +260,11 @@ export function Services({
                       <p className={`text-xs font-semibold uppercase tracking-[0.14em] ${palette.codeText}`}>
                         {category.code} · {category.title}
                       </p>
-                      <h3 className="mt-1.5 font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#111111]">
+                      <h3 className="mt-1.5 font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#090A0D]">
                         {category.headline}
                       </h3>
                     </div>
-                    <p className="text-sm sm:text-base text-[#555555] max-w-xl">
+                    <p className="text-sm sm:text-base text-[#475569] max-w-xl">
                       {category.description}
                     </p>
                   </div>
@@ -271,25 +272,16 @@ export function Services({
                   <div className="mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                     {items.map((service, idx) => {
                       const isExpanded = expandedServiceId === service.id;
-                      const isNeonAccent = service.accent === 'red';
-                      const iconBoxClass = isNeonAccent
-                        ? 'bg-[#E7FFF0] text-[#04783A]'
-                        : 'bg-[#EEF3FF] text-[#165DFF]';
+                      const isPrimaryTone = service.accent === 'red';
+                      const iconBoxClass = isPrimaryTone
+                        ? 'glossy-black text-white'
+                        : 'bg-[#EFF4FF] text-[#1D4ED8] border border-[#1D4ED8]/15';
                       const cardSurface = service.featured
-                        ? isNeonAccent
-                          ? 'bg-white border-[#18F26A]/55'
-                          : 'bg-white border-[#165DFF]/35'
+                        ? 'bg-white border-black/20 shadow-xs'
                         : 'bg-white border-black/10';
-                      const highlightBox =
-                        category.id === 'growth-marketing'
-                          ? 'bg-gradient-to-r from-[#EEF3FF] via-[#F3EEFF] to-[#E6FAFF] text-[#4338CA]'
-                          : category.id === 'planning-operations'
-                            ? 'bg-gradient-to-r from-[#E6FAFF] via-[#E7FFF0] to-[#EEF3FF] text-[#065F46]'
-                            : category.id === 'advisory-assurance'
-                              ? 'bg-gradient-to-r from-[#FCFFE0] via-[#E7FFF0] to-[#E6FAFF] text-[#3F4D00]'
-                              : isNeonAccent
-                                ? 'bg-gradient-to-r from-[#E7FFF0] via-[#E6FAFF] to-[#FCFFE0] text-[#045E2C]'
-                                : 'bg-gradient-to-r from-[#EEF3FF] via-[#E6FAFF] to-[#E7FFF0] text-[#0F43B8]';
+                      const highlightBox = isPrimaryTone
+                        ? 'bg-[#F6F8FB] border border-black/8 text-[#090A0D]'
+                        : 'bg-[#EFF4FF] border border-[#1D4ED8]/12 text-[#1E3A8A]';
 
                       return (
                         <motion.article
@@ -299,7 +291,7 @@ export function Services({
                           viewport={{ once: true, amount: 0.12 }}
                           transition={{ duration: 0.42, delay: Math.min(idx * 0.04, 0.2) }}
                           whileHover={{ y: -4 }}
-                          className={`group rounded-xl border hover:border-[#18F26A] hover:shadow-md transition-all p-6 flex flex-col justify-between ${cardSurface}`}
+                          className={`group rounded-xl border hover:border-[#090A0D] hover:shadow-md transition-all p-6 flex flex-col justify-between ${cardSurface}`}
                         >
                           <div>
                             <div className="flex items-start justify-between gap-4">
@@ -309,19 +301,19 @@ export function Services({
                                 <ServiceIcon name={service.iconName} className="w-5 h-5" />
                               </div>
                               <div className="text-right">
-                                <span className="text-xs font-semibold text-[#595959] tabular-nums block">
+                                <span className="text-xs font-semibold text-[#64748B] tabular-nums block">
                                   {service.number} / {service.categoryLabel}
                                 </span>
                                 {service.featured ? (
-                                  <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#04783A] bg-[#E7FFF0] px-2 py-0.5 rounded mt-1">
-                                    <Sparkles className="w-3 h-3" aria-hidden="true" />
-                                    Flagship Capability
+                                  <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-white glossy-black px-2 py-0.5 rounded mt-1">
+                                    <Sparkles className="w-3 h-3 text-[#D6BE96]" aria-hidden="true" />
+                                    Flagship
                                   </span>
                                 ) : null}
                               </div>
                             </div>
 
-                            <h4 className="mt-5 font-display text-xl font-bold text-[#111111] group-hover:text-[#04783A] transition-colors">
+                            <h4 className="mt-5 font-display text-xl font-bold text-[#090A0D] group-hover:text-[#1D4ED8] transition-colors">
                               {service.name}
                             </h4>
 
@@ -329,7 +321,7 @@ export function Services({
                               Best for: {service.bestFor}
                             </div>
 
-                            <p className="mt-3 text-sm text-[#4A4A4A] leading-relaxed">
+                            <p className="mt-3 text-sm text-[#475569] leading-relaxed">
                               {service.description}
                             </p>
 
@@ -337,9 +329,9 @@ export function Services({
                               type="button"
                               onClick={() => toggleExpand(service.id)}
                               aria-expanded={isExpanded}
-                              className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#165DFF] hover:text-[#111111] transition-colors cursor-pointer"
+                              className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#1D4ED8] hover:text-[#090A0D] transition-colors cursor-pointer"
                             >
-                              <span>{isExpanded ? 'Hide scope details' : 'View key scope'}</span>
+                              <span>{isExpanded ? 'Hide scope' : 'Key deliverables'}</span>
                               <ChevronDown
                                 className={`w-3.5 h-3.5 transition-transform duration-200 ${
                                   isExpanded ? 'rotate-180' : ''
@@ -355,11 +347,11 @@ export function Services({
                                   animate={{ opacity: 1, height: 'auto' }}
                                   exit={{ opacity: 0, height: 0 }}
                                   transition={{ duration: 0.22, ease: 'easeOut' }}
-                                  className="overflow-hidden mt-3 pt-3 border-t border-black/10 space-y-1.5 text-xs text-[#444444]"
+                                  className="overflow-hidden mt-3 pt-3 border-t border-black/10 space-y-1.5 text-xs text-[#334155]"
                                 >
                                   {service.deliverables.map((item) => (
                                     <li key={item} className="flex items-center gap-2">
-                                      <span className="text-[#04783A] font-bold">·</span>
+                                      <span className="text-[#090A0D] font-bold">·</span>
                                       <span>{item}</span>
                                     </li>
                                   ))}
@@ -373,7 +365,7 @@ export function Services({
                               href={service.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#111111] hover:text-[#04783A] transition-colors"
+                              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#090A0D] hover:text-[#1D4ED8] transition-colors"
                             >
                               <span>Explore Service</span>
                               <ArrowUpRight
@@ -385,7 +377,7 @@ export function Services({
                             <button
                               type="button"
                               onClick={() => onSelectServiceForEnquiry(service.name)}
-                              className="px-3.5 py-1.5 rounded-md bg-[#F3F7FC] border border-black/10 text-xs font-bold text-[#111111] hover:bg-[#18F26A] hover:text-[#0A0E12] hover:border-[#18F26A] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                              className="px-3.5 py-1.5 rounded-md bg-[#F6F8FB] border border-black/10 text-xs font-semibold text-[#090A0D] hover:bg-[#090A0D] hover:text-white hover:border-[#090A0D] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                             >
                               Enquire
                             </button>

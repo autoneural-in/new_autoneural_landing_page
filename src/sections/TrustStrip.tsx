@@ -6,23 +6,23 @@ const CORE_PILLARS = [
   {
     code: '01',
     name: 'Consultancy',
-    title: 'Technology Strategy & Business Consultancy',
+    title: 'Architecture & Roadmap',
     description:
-      'We begin by understanding business objectives, current systems and growth plans to define the right architecture and roadmap before coding starts.',
+      'Audit workflows and lock in the right system architecture before writing a line of code.',
   },
   {
     code: '02',
     name: 'Analytics',
-    title: 'Data, Analytics & Business Intelligence',
+    title: 'Data & Live BI',
     description:
-      'Connect data sources, automate recurring reporting and equip leadership teams with KPI dashboards built for clear operational decisions.',
+      'Connect siloed reports into automated KPI dashboards built for instant clarity.',
   },
   {
     code: '03',
     name: 'Solutions',
-    title: 'Custom Software & AI-Powered Solutions',
+    title: 'AI & Custom Software',
     description:
-      'Engineer custom software, SaaS platforms, AI agents, CRM/ERP systems and workflow automations designed around real operational requirements.',
+      'Build SaaS platforms, AI agents, CRM/ERP cores, and workflows around your operations.',
   },
 ];
 
@@ -31,14 +31,14 @@ const ESTABLISHED_ORGANISATIONS: {
   name: string;
   roleContext: string;
 }[] = [
-  { id: 'jio', name: 'Jio', roleContext: 'Telecom & digital scale leadership background' },
-  { id: 'reliance', name: 'Reliance', roleContext: 'Enterprise operations & commercial background' },
-  { id: 'mckinsey', name: 'McKinsey & Company', roleContext: 'Strategy & transformation methodology background' },
-  { id: 'tcs', name: 'TCS', roleContext: 'Enterprise software delivery background' },
-  { id: 'google', name: 'Google', roleContext: 'Cloud, search & AI ecosystem expertise' },
-  { id: 'microsoft', name: 'Microsoft', roleContext: 'Enterprise cloud & Azure engineering background' },
-  { id: 'hul', name: 'Hindustan Unilever', roleContext: 'Commercial & FMCG enterprise operations background' },
-  { id: 'emami', name: 'Emami Limited', roleContext: 'Commercial & regional distribution leadership background' },
+  { id: 'jio', name: 'Jio', roleContext: 'Telecom & digital scale leadership' },
+  { id: 'reliance', name: 'Reliance', roleContext: 'Enterprise ops & commercial scale' },
+  { id: 'mckinsey', name: 'McKinsey & Company', roleContext: 'Strategy & transformation rigor' },
+  { id: 'tcs', name: 'TCS', roleContext: 'Enterprise software delivery' },
+  { id: 'google', name: 'Google', roleContext: 'Cloud, search & AI systems' },
+  { id: 'microsoft', name: 'Microsoft', roleContext: 'Enterprise cloud & Azure build' },
+  { id: 'hul', name: 'Hindustan Unilever', roleContext: 'FMCG & commercial operations' },
+  { id: 'emami', name: 'Emami Limited', roleContext: 'Regional distribution leadership' },
 ];
 
 export function TrustStrip() {
@@ -52,9 +52,8 @@ export function TrustStrip() {
             title="Built on Technology. Driven by Experience."
             highlightWord="Driven by Experience."
           />
-          <p className="text-sm sm:text-base text-[#555555] max-w-xl">
-            AutoNeural Solutions Private Limited designs and builds technology around your business
-            processes—not the other way around.
+          <p className="text-sm sm:text-base text-[#475569] max-w-md">
+            Technology shaped cleanly around your workflows—never the reverse.
           </p>
         </div>
 
@@ -68,37 +67,37 @@ export function TrustStrip() {
             <div
               key={pillar.code}
               data-pillar-card
-              className="rounded-xl bg-[#F3F7FC] border border-black/10 hover:border-[#18F26A] hover:-translate-y-1 transition-all duration-200 p-6 flex flex-col justify-between"
+              className="rounded-xl bg-[#F6F8FB] border border-black/10 hover:border-[#090A0D] hover:-translate-y-1 transition-all duration-200 p-6 flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between text-xs font-semibold">
-                  <span className="px-2 py-0.5 rounded bg-[#E7FFF0] text-[#04783A] font-bold">{pillar.code}</span>
-                  <span className="text-[#595959] uppercase tracking-[0.1em]">{pillar.name}</span>
+                  <span className="px-2.5 py-0.5 rounded glossy-black text-white font-bold tabular-nums">
+                    {pillar.code}
+                  </span>
+                  <span className="text-[#475569] uppercase tracking-[0.12em]">{pillar.name}</span>
                 </div>
-                <h3 className="mt-3 font-display text-lg font-bold text-[#111111]">
+                <h3 className="mt-3 font-display text-lg font-bold text-[#090A0D]">
                   {pillar.title}
                 </h3>
-                <p className="mt-2 text-sm text-[#555555] leading-relaxed">{pillar.description}</p>
+                <p className="mt-2 text-sm text-[#475569] leading-relaxed">{pillar.description}</p>
               </div>
             </div>
           ))}
         </ScrollReveal>
 
-        <div className="mt-10 rounded-2xl bg-[#EEF3FF] border border-[#165DFF]/15 p-6 sm:p-8">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#165DFF]/15">
+        <div className="mt-10 rounded-2xl bg-[#F6F8FB] border border-black/10 p-6 sm:p-8">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-black/10">
             <div>
-              <h3 className="font-display text-lg sm:text-xl font-bold text-[#111111]">
+              <h3 className="font-display text-lg sm:text-xl font-bold text-[#090A0D]">
                 Professional Experience Across Established Organisations
               </h3>
-              <p className="text-xs sm:text-sm text-[#4A4A4A] mt-1">
-                Pedigree and enterprise exposure brought across global technology, strategy, and
-                commercial operations (reflecting individual career backgrounds rather than
-                corporate client endorsements).
+              <p className="text-xs sm:text-sm text-[#475569] mt-1">
+                Leadership pedigree from global tech, strategy, and enterprise teams (individual career backgrounds).
               </p>
             </div>
             <a
               href="#contact"
-              className="text-xs font-semibold text-[#165DFF] hover:underline whitespace-nowrap shrink-0"
+              className="text-xs font-semibold text-[#1D4ED8] hover:text-[#090A0D] hover:underline whitespace-nowrap shrink-0"
             >
               Discuss Your Project →
             </a>
@@ -114,12 +113,12 @@ export function TrustStrip() {
               <div
                 key={org.id}
                 data-org-card
-                className="group rounded-xl bg-white border border-black/10 hover:border-[#165DFF]/50 hover:-translate-y-0.5 transition-all duration-200 p-4 flex flex-col justify-between gap-3"
+                className="group rounded-xl bg-white border border-black/10 hover:border-[#090A0D]/50 hover:-translate-y-0.5 transition-all duration-200 p-4 flex flex-col justify-between gap-3"
               >
                 <div className="flex items-center min-h-[38px]">
                   <EnterpriseLogo id={org.id} />
                 </div>
-                <p className="text-xs text-[#595959] leading-snug">{org.roleContext}</p>
+                <p className="text-xs text-[#64748B] leading-snug">{org.roleContext}</p>
               </div>
             ))}
           </ScrollReveal>

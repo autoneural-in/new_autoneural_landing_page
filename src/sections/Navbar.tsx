@@ -54,13 +54,13 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.45, ease: [0.2, 0.8, 0.2, 1] }}
       className={`sticky top-0 z-50 border-b border-black/10 transition-all duration-200 ${
-        scrolled ? 'bg-[#F3F7FC]/95 backdrop-blur-md shadow-xs' : 'bg-[#F3F7FC]'
+        scrolled ? 'bg-[#F6F8FB]/95 backdrop-blur-md shadow-xs' : 'bg-[#F6F8FB]'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-8">
         <a
           href="#top"
-          className="flex items-center gap-2.5 shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#165DFF]"
+          className="flex items-center gap-2.5 shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D4ED8]"
           aria-label="AutoNeural Solutions Home"
         >
           <img
@@ -80,12 +80,12 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
                     onClick={() => setDropdownOpen((prev) => !prev)}
                     aria-expanded={dropdownOpen}
                     aria-haspopup="true"
-                    className="inline-flex items-center gap-1 text-sm font-semibold text-[#111111] hover:text-[#04783A] transition-colors whitespace-nowrap shrink-0 py-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#165DFF]"
+                    className="inline-flex items-center gap-1 text-sm font-semibold text-[#090A0D] hover:text-[#1D4ED8] transition-colors whitespace-nowrap shrink-0 py-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D4ED8] cursor-pointer"
                   >
                     <span>{item.label}</span>
                     <ChevronDown
                       className={`w-4 h-4 transition-transform duration-200 ${
-                        dropdownOpen ? 'rotate-180 text-[#04783A]' : ''
+                        dropdownOpen ? 'rotate-180 text-[#1D4ED8]' : ''
                       }`}
                       aria-hidden="true"
                     />
@@ -98,11 +98,11 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: 6, scale: 0.98 }}
                         transition={{ duration: 0.18, ease: [0.2, 0.8, 0.2, 1] }}
-                        className="absolute left-0 top-full mt-2 w-80 rounded-xl bg-white border border-black/10 shadow-lg p-2 z-50"
+                        className="absolute left-0 top-full mt-2 w-80 rounded-xl bg-white border border-black/10 shadow-xl p-2 z-50"
                       >
                         <div className="px-3 py-2 border-b border-black/5">
-                          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#616161]">
-                            21 Capabilities Across 5 Practices
+                          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#64748B]">
+                            21 Services · 5 Practices
                           </p>
                         </div>
                         <div className="mt-1 space-y-0.5">
@@ -111,12 +111,12 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
                               key={sub.label}
                               type="button"
                               onClick={() => handleCategoryJump(sub.label)}
-                              className="w-full text-left px-3 py-2.5 rounded-lg hover:bg-[#E7FFF0] transition-colors group"
+                              className="w-full text-left px-3 py-2.5 rounded-lg hover:bg-[#F6F8FB] transition-colors group cursor-pointer"
                             >
-                              <span className="block text-sm font-semibold text-[#111111] group-hover:text-[#04783A]">
+                              <span className="block text-sm font-semibold text-[#090A0D] group-hover:text-[#1D4ED8]">
                                 {sub.label}
                               </span>
-                              <span className="block text-xs text-[#595959] mt-0.5 leading-snug">
+                              <span className="block text-xs text-[#64748B] mt-0.5 leading-snug">
                                 {sub.description}
                               </span>
                             </button>
@@ -133,7 +133,7 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-sm font-semibold text-[#111111] hover:text-[#04783A] transition-colors whitespace-nowrap shrink-0 py-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#165DFF]"
+                className="text-sm font-semibold text-[#090A0D] hover:text-[#1D4ED8] transition-colors whitespace-nowrap shrink-0 py-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D4ED8]"
               >
                 {item.label}
               </a>
@@ -144,7 +144,7 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
         <div className="flex items-center gap-3 shrink-0">
           <a
             href="#contact"
-            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-[#18F26A] text-[#0A0E12] text-sm font-bold hover:bg-[#E2FF1A] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#165DFF] shadow-xs"
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg glossy-black text-sm font-semibold transition-all whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
           >
             Book a Consultation
           </a>
@@ -154,7 +154,7 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-black/15 text-[#111111] hover:bg-white transition-colors"
+            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-black/15 text-[#090A0D] hover:bg-white transition-colors"
           >
             {mobileOpen ? <X className="w-5 h-5" aria-hidden="true" /> : <Menu className="w-5 h-5" aria-hidden="true" />}
           </button>
@@ -162,13 +162,13 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
       </div>
 
       {mobileOpen ? (
-        <div className="lg:hidden border-t border-black/10 bg-[#F3F7FC] px-4 py-4 space-y-2">
+        <div className="lg:hidden border-t border-black/10 bg-[#F6F8FB] px-4 py-4 space-y-2">
           {PRIMARY_NAV_ITEMS.map((item) => (
             <a
               key={item.label}
               href={item.href}
               onClick={() => setMobileOpen(false)}
-              className="block px-3 py-2.5 rounded-lg text-base font-semibold text-[#111111] hover:bg-white hover:text-[#04783A]"
+              className="block px-3 py-2.5 rounded-lg text-base font-semibold text-[#090A0D] hover:bg-white hover:text-[#1D4ED8]"
             >
               {item.label}
             </a>
@@ -176,7 +176,7 @@ export function Navbar({ onSelectServiceCategory }: NavbarProps) {
           <a
             href="#contact"
             onClick={() => setMobileOpen(false)}
-            className="block w-full text-center px-4 py-3 mt-2 rounded-lg bg-[#18F26A] text-[#0A0E12] text-sm font-bold hover:bg-[#E2FF1A]"
+            className="block w-full text-center px-4 py-3 mt-2 rounded-lg glossy-black text-sm font-semibold"
           >
             Book a Consultation
           </a>

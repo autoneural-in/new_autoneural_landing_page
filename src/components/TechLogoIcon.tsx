@@ -194,7 +194,7 @@ export function TechLogoIcon({ id, shortLabel, color }: TechLogoIconProps) {
           <rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="url(#llmGrad)" />
           <circle cx="8" cy="9" r="1.6" fill="#FFFFFF" />
           <circle cx="16" cy="9" r="1.6" fill="#FFFFFF" />
-          <circle cx="12" cy="15.5" r="1.8" fill="#E2FF1A" />
+          <circle cx="12" cy="15.5" r="1.8" fill="#38BDF8" />
           <path d="M8 9h8M8 9l4 6.5M16 9l-4 6.5" stroke="#FFFFFF" strokeWidth="1.4" />
         </svg>
       );
@@ -221,7 +221,7 @@ export function TechLogoIcon({ id, shortLabel, color }: TechLogoIconProps) {
       return (
         <svg viewBox="0 0 24 24" className="w-6 h-6 shrink-0" fill="none" aria-hidden="true">
           <rect x="2.5" y="4" width="19" height="16" rx="4" fill="#165DFF" />
-          <path d="M9 8.5L5.8 12 9 15.5M15 8.5L18.2 12 15 15.5M13 8l-2 8" stroke="#18F26A" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M9 8.5L5.8 12 9 15.5M15 8.5L18.2 12 15 15.5M13 8l-2 8" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
     case 'webhooks':
@@ -238,7 +238,7 @@ export function TechLogoIcon({ id, shortLabel, color }: TechLogoIconProps) {
         <svg viewBox="0 0 24 24" className="w-6 h-6 shrink-0" fill="none" aria-hidden="true">
           <rect x="3" y="9" width="2.6" height="6" rx="1.3" fill="#059669" />
           <rect x="7.5" y="5.5" width="2.6" height="13" rx="1.3" fill="#0EA5E9" />
-          <rect x="12" y="3.5" width="2.6" height="17" rx="1.3" fill="#18F26A" />
+          <rect x="12" y="3.5" width="2.6" height="17" rx="1.3" fill="#10B981" />
           <rect x="16.5" y="6.5" width="2.6" height="11" rx="1.3" fill="#165DFF" />
           <rect x="20.5" y="9.5" width="2" height="5" rx="1" fill="#06B6D4" />
         </svg>

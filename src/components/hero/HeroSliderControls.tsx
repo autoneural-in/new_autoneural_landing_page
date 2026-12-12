@@ -36,7 +36,7 @@ export function HeroSliderControls({
           type="button"
           onClick={onPrev}
           aria-label="Previous slide"
-          className="w-10 h-10 rounded-full border border-black/15 bg-white text-[#111111] flex items-center justify-center hover:border-[#04783A] hover:bg-[#E7FFF0] hover:text-[#04783A] active:scale-95 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#165DFF]"
+          className="w-10 h-10 rounded-full border border-black/15 bg-white text-[#090A0D] flex items-center justify-center hover:bg-[#090A0D] hover:text-white hover:border-[#090A0D] active:scale-95 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
         >
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
         </button>
@@ -46,7 +46,7 @@ export function HeroSliderControls({
           onClick={onTogglePause}
           aria-label={isPaused ? 'Play slideshow' : 'Pause slideshow'}
           aria-pressed={isPaused}
-          className="w-10 h-10 rounded-full border border-black/15 bg-white text-[#111111] flex items-center justify-center hover:border-[#165DFF] hover:bg-[#EEF3FF] hover:text-[#165DFF] active:scale-95 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#165DFF]"
+          className="w-10 h-10 rounded-full border border-black/15 bg-white text-[#090A0D] flex items-center justify-center hover:bg-[#090A0D] hover:text-white hover:border-[#090A0D] active:scale-95 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
         >
           {isPaused ? (
             <Play className="w-4 h-4 ml-0.5" aria-hidden="true" />
@@ -59,7 +59,7 @@ export function HeroSliderControls({
           type="button"
           onClick={onNext}
           aria-label="Next slide"
-          className="w-10 h-10 rounded-full border border-black/15 bg-white text-[#111111] flex items-center justify-center hover:border-[#04783A] hover:bg-[#E7FFF0] hover:text-[#04783A] active:scale-95 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#165DFF]"
+          className="w-10 h-10 rounded-full border border-black/15 bg-white text-[#090A0D] flex items-center justify-center hover:bg-[#090A0D] hover:text-white hover:border-[#090A0D] active:scale-95 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
         >
           <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </button>
@@ -81,17 +81,17 @@ export function HeroSliderControls({
               aria-selected={isActive}
               aria-label={`Go to slide ${index + 1}`}
               onClick={() => onSelectSlide(index)}
-              className="group relative h-6 flex-1 flex items-center cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#165DFF]"
+              className="group relative h-6 flex-1 flex items-center cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
             >
               <span className="block w-full h-[3px] rounded-full bg-black/15 overflow-hidden group-hover:h-[4px] transition-all">
                 {isDone ? (
-                  <span className="block w-full h-full bg-[#18F26A]" />
+                  <span className="block w-full h-full bg-[#090A0D]" />
                 ) : null}
                 {isActive ? (
                   <span
                     key={`${activeIndex}-${cycleKey}`}
                     onAnimationEnd={onSegmentComplete}
-                    className="block w-full h-full bg-gradient-to-r from-[#18F26A] via-[#06B6D4] to-[#E2FF1A] hb-seg-fill-active"
+                    className="block w-full h-full bg-gradient-to-r from-[#090A0D] via-[#1D4ED8] to-[#94A3B8] hb-seg-fill-active"
                   />
                 ) : null}
               </span>
@@ -100,7 +100,7 @@ export function HeroSliderControls({
         })}
       </div>
 
-      <span className="font-display text-xs font-bold tracking-wider text-[#555555] tabular-nums shrink-0">
+      <span className="font-display text-xs font-bold tracking-wider text-[#475569] tabular-nums shrink-0">
         {formatSlideCounter(activeIndex, totalSlides)}
       </span>
     </div>

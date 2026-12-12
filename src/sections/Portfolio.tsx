@@ -16,12 +16,12 @@ const PORTFOLIO_FILTERS = [
 ];
 
 const METRIC_HIGHLIGHT_STYLES = [
-  { metric: 'text-[#04783A]', band: 'bg-gradient-to-r from-[#E7FFF0] via-[#E6FAFF] to-[#FCFFE0] border-[#18F26A]/35' },
-  { metric: 'text-[#165DFF]', band: 'bg-gradient-to-r from-[#EEF3FF] via-[#E6FAFF] to-[#E7FFF0] border-[#165DFF]/20' },
-  { metric: 'text-[#6D28D9]', band: 'bg-gradient-to-r from-[#F3EEFF] via-[#EEF3FF] to-[#E6FAFF] border-[#6D28D9]/20' },
-  { metric: 'text-[#0284C7]', band: 'bg-gradient-to-r from-[#E6FAFF] via-[#EEF3FF] to-[#E7FFF0] border-[#06B6D4]/25' },
-  { metric: 'text-[#526600]', band: 'bg-gradient-to-r from-[#FCFFE0] via-[#E7FFF0] to-[#E6FAFF] border-[#C6E600]/45' },
-  { metric: 'text-[#165DFF]', band: 'bg-gradient-to-r from-[#EEF3FF] via-[#E6FAFF] to-[#E7FFF0] border-[#165DFF]/20' },
+  { metric: 'text-white', band: 'glossy-black border-white/15', sub: 'text-neutral-200' },
+  { metric: 'text-[#1D4ED8]', band: 'bg-[#EFF4FF] border-[#1D4ED8]/15', sub: 'text-[#090A0D]' },
+  { metric: 'text-white', band: 'glossy-black border-white/15', sub: 'text-neutral-200' },
+  { metric: 'text-[#1E3A8A]', band: 'bg-[#F6F8FB] border-black/10', sub: 'text-[#090A0D]' },
+  { metric: 'text-white', band: 'glossy-black border-white/15', sub: 'text-neutral-200' },
+  { metric: 'text-[#1D4ED8]', band: 'bg-[#EFF4FF] border-[#1D4ED8]/15', sub: 'text-[#090A0D]' },
 ];
 
 export function Portfolio() {
@@ -33,24 +33,24 @@ export function Portfolio() {
   }, [selectedFilter]);
 
   return (
-    <section id="portfolio" className="py-20 sm:py-24 bg-[#F3F7FC] border-b border-black/10">
+    <section id="portfolio" className="py-20 sm:py-24 bg-[#F6F8FB] border-b border-black/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <SectionHeader
-            eyebrow="Trust Is Built Through Real Work"
-            eyebrowAccent="neon"
+            eyebrow="Documented Results"
+            eyebrowAccent="red"
             title="Our Work Speaks Through What We Build."
             highlightWord="What We Build."
-            description="Verified operational outcomes documented on autoneural.in across AI agents, workflow automation, data dashboards, CRM routing, and custom software."
+            description="Verified client deployments across AI agents, automation, BI dashboards, CRM, and software."
           />
 
           <a
             href="https://autoneural.in/insights/case-studies"
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#111111] hover:text-[#04783A] transition-colors whitespace-nowrap shrink-0"
+            className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#090A0D] hover:text-[#1D4ED8] transition-colors whitespace-nowrap shrink-0"
           >
-            <span>See all customer stories on autoneural.in</span>
+            <span>All case studies on autoneural.in</span>
             <ArrowUpRight
               className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
               aria-hidden="true"
@@ -72,10 +72,10 @@ export function Portfolio() {
                 role="tab"
                 aria-selected={active}
                 onClick={() => setSelectedFilter(filter)}
-                className={`relative px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                className={`relative px-3.5 py-2 rounded-lg text-xs font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                   active
-                    ? 'bg-[#111111] text-white'
-                    : 'bg-white border border-black/10 text-[#333333] hover:border-[#18F26A] hover:text-[#04783A]'
+                    ? 'glossy-black text-white'
+                    : 'bg-white border border-black/10 text-[#334155] hover:border-[#090A0D] hover:text-[#090A0D]'
                 }`}
               >
                 {filter}
@@ -99,7 +99,7 @@ export function Portfolio() {
                   exit={{ opacity: 0, scale: 0.96 }}
                   transition={{ duration: 0.4, delay: idx * 0.05 }}
                   whileHover={{ y: -5 }}
-                  className="group rounded-xl bg-white border border-black/10 overflow-hidden flex flex-col justify-between hover:border-[#18F26A] hover:shadow-lg transition-all"
+                  className="group rounded-xl bg-white border border-black/10 overflow-hidden flex flex-col justify-between hover:border-[#090A0D] hover:shadow-lg transition-all"
                 >
                   <div>
                     <div className="relative h-48 overflow-hidden">
@@ -113,7 +113,7 @@ export function Portfolio() {
                     </div>
 
                     <div className="p-6">
-                      <div className="flex items-center gap-2 text-xs font-medium text-[#595959]">
+                      <div className="flex items-center gap-2 text-xs font-medium text-[#64748B]">
                         <span>{study.sector}</span>
                         <span aria-hidden="true">·</span>
                         <span>{study.service}</span>
@@ -125,27 +125,27 @@ export function Portfolio() {
                         >
                           {study.metricValue}
                         </span>
-                        <p className="mt-1 text-sm font-semibold text-[#111111]">
+                        <p className={`mt-1 text-sm font-semibold ${highlight.sub}`}>
                           {study.metricLabel}
                         </p>
                       </div>
 
-                      <h3 className="mt-4 font-display text-lg font-bold text-[#111111] group-hover:text-[#04783A] transition-colors">
+                      <h3 className="mt-4 font-display text-lg font-bold text-[#090A0D] group-hover:text-[#1D4ED8] transition-colors">
                         {study.title}
                       </h3>
-                      <p className="mt-2 text-sm text-[#4A4A4A] leading-relaxed">
+                      <p className="mt-2 text-sm text-[#475569] leading-relaxed">
                         {study.description}
                       </p>
                     </div>
                   </div>
 
                   <div className="px-6 pb-6 pt-3 border-t border-black/5 flex flex-col gap-3">
-                    <p className="text-xs text-[#595959]">{study.technologies.join(' · ')}</p>
+                    <p className="text-xs text-[#64748B]">{study.technologies.join(' · ')}</p>
                     <a
                       href={study.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#111111] hover:text-[#04783A] transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#090A0D] hover:text-[#1D4ED8] transition-colors"
                     >
                       <span>Read Case Study</span>
                       <ArrowUpRight

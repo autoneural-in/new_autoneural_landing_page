@@ -3,10 +3,10 @@ import { TESTIMONIAL_ROWS } from '../data/testimonials';
 import { SectionHeader } from '../components/SectionHeader';
 
 const CARD_HIGHLIGHTS = [
-  { metric: 'text-[#04783A]', avatar: 'bg-[#E7FFF0] text-[#04783A]', bar: 'bg-[#18F26A]' },
-  { metric: 'text-[#165DFF]', avatar: 'bg-[#EEF3FF] text-[#165DFF]', bar: 'bg-[#165DFF]' },
-  { metric: 'text-[#526600]', avatar: 'bg-[#FCFFE0] text-[#526600]', bar: 'bg-[#E2FF1A]' },
-  { metric: 'text-[#0284C7]', avatar: 'bg-[#E6FAFF] text-[#0284C7]', bar: 'bg-[#06B6D4]' },
+  { metric: 'text-[#090A0D]', avatar: 'glossy-black text-white', bar: 'bg-[#090A0D]' },
+  { metric: 'text-[#1D4ED8]', avatar: 'bg-[#EFF4FF] text-[#1D4ED8]', bar: 'bg-[#1D4ED8]' },
+  { metric: 'text-[#090A0D]', avatar: 'bg-[#F1F5F9] text-[#090A0D]', bar: 'bg-[#334155]' },
+  { metric: 'text-[#7C6238]', avatar: 'bg-[#FBF8F3] text-[#7C6238]', bar: 'bg-[#9A7B4F]' },
 ];
 
 export function TestimonialsMarquee() {
@@ -22,11 +22,11 @@ export function TestimonialsMarquee() {
             eyebrowAccent="blue"
             title="What Our Clients Say About Us."
             highlightWord="Say About Us."
-            description="Perspectives and verified operational results across AI agents, automation workflows, analytics screens, and custom engineering deployments."
+            description="Verified operational outcomes from production AI and software deployments."
           />
-          <p className="text-xs text-[#595959] max-w-xs leading-relaxed">
-            Continuous stream reflecting documented client outcomes published on{' '}
-            <span className="font-semibold text-[#111111]">autoneural.in</span>. Hover any card to
+          <p className="text-xs text-[#64748B] max-w-xs leading-relaxed">
+            Published client results on{' '}
+            <span className="font-semibold text-[#090A0D]">autoneural.in</span>. Hover any card to
             pause.
           </p>
         </div>
@@ -42,7 +42,7 @@ export function TestimonialsMarquee() {
           return (
             <div key={row.id} className="marquee-track">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-2.5">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#595959]">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#64748B]">
                   {row.label}
                 </p>
               </div>
@@ -55,11 +55,11 @@ export function TestimonialsMarquee() {
                       <article
                         key={`${row.id}-${item.id}-${idx}`}
                         tabIndex={0}
-                        className="group relative w-[330px] sm:w-[400px] shrink-0 rounded-2xl bg-[#F3F7FC] border border-black/10 hover:border-[#18F26A] hover:bg-white transition-all duration-200 p-6 flex flex-col justify-between overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#165DFF]"
+                        className="group relative w-[330px] sm:w-[400px] shrink-0 rounded-2xl bg-[#F6F8FB] border border-black/10 hover:border-[#090A0D] hover:bg-white transition-all duration-200 p-6 flex flex-col justify-between overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
                       >
                         <span
                           aria-hidden="true"
-                          className={`absolute top-0 inset-x-0 h-[3px] ${palette.bar}`}
+                          className={`absolute top-0 inset-x-0 h-[2px] ${palette.bar}`}
                         />
 
                         <div>
@@ -70,17 +70,17 @@ export function TestimonialsMarquee() {
                               >
                                 {item.metric}
                               </span>
-                              <p className="text-xs font-semibold text-[#111111] mt-0.5">
+                              <p className="text-xs font-semibold text-[#090A0D] mt-0.5">
                                 {item.metricLabel}
                               </p>
                             </div>
                             <Quote
-                              className="w-5 h-5 text-black/20 group-hover:text-[#165DFF] transition-colors shrink-0"
+                              className="w-5 h-5 text-black/15 group-hover:text-[#090A0D] transition-colors shrink-0"
                               aria-hidden="true"
                             />
                           </div>
 
-                          <p className="mt-4 text-sm text-[#242424] leading-relaxed">
+                          <p className="mt-4 text-sm text-[#1E293B] leading-relaxed">
                             &ldquo;{item.quote}&rdquo;
                           </p>
                         </div>
@@ -93,10 +93,10 @@ export function TestimonialsMarquee() {
                             {item.initials}
                           </div>
                           <div className="min-w-0">
-                            <p className="font-display text-xs font-bold text-[#111111] truncate">
+                            <p className="font-display text-xs font-bold text-[#090A0D] truncate">
                               {item.clientRole}
                             </p>
-                            <p className="text-[11px] text-[#595959] truncate">
+                            <p className="text-[11px] text-[#64748B] truncate">
                               {item.sector} · {item.service}
                             </p>
                           </div>

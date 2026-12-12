@@ -6,7 +6,7 @@ export function Footer() {
   const featuredServices = ALL_SERVICES.slice(0, 8);
 
   return (
-    <footer className="bg-[#0D0E11] text-neutral-300 border-t border-white/10">
+    <footer className="bg-[#090A0D] text-neutral-300 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-4">
@@ -20,12 +20,12 @@ export function Footer() {
             <p className="mt-4 text-sm font-semibold text-white">
               {COMPANY_INFO.legalName}
             </p>
-            <p className="mt-1 text-xs uppercase tracking-[0.12em] text-[#18F26A] font-semibold">
+            <p className="mt-1 text-xs uppercase tracking-[0.12em] text-[#D6BE96] font-semibold">
               {COMPANY_INFO.tagline}
             </p>
             <p className="mt-3 text-sm text-neutral-400 leading-relaxed">
-              Technology-driven software development and business solutions company in Kolkata,
-              India, building AI agents, automation, custom software, analytics, and cloud systems.
+              Software engineering and AI automation studio in Kolkata—building agents, SaaS,
+              analytics, and cloud platforms.
             </p>
           </div>
 
@@ -47,7 +47,7 @@ export function Footer() {
                 </li>
               ))}
               <li>
-                <a href="#services" className="text-[#E2FF1A] font-semibold hover:text-[#18F26A] transition-colors">
+                <a href="#services" className="text-white font-semibold underline underline-offset-4 hover:text-[#93C5FD] transition-colors">
                   View all 21 services →
                 </a>
               </li>
@@ -76,12 +76,12 @@ export function Footer() {
               </li>
               <li>
                 <a href="#testimonials" className="hover:text-white transition-colors">
-                  Client Testimonials
+                  Testimonials
                 </a>
               </li>
               <li>
                 <a href="#partners" className="hover:text-white transition-colors">
-                  Certified Partners
+                  Partners
                 </a>
               </li>
               <li>

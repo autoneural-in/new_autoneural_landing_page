@@ -26,7 +26,7 @@ export function ResilientImage({
         aria-label={alt}
       >
         <div className="w-12 h-12 rounded-xl border border-white/15 bg-white/5 flex items-center justify-center mb-3">
-          <Building2 className="w-6 h-6 text-[#18F26A]" aria-hidden="true" />
+          <Building2 className="w-6 h-6 text-[#CBD5E1]" aria-hidden="true" />
         </div>
         <span className="font-display text-sm font-semibold tracking-wide text-white/90 text-center">
           {fallbackLabel}

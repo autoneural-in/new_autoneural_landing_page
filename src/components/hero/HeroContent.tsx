@@ -73,12 +73,12 @@ export function HeroContent({ slide }: HeroContentProps) {
   const highlightPhrase = slide.headlineLines[slide.accentLineIndex];
 
   return (
-    <div ref={containerRef} key={slide.id} className="min-h-[390px] sm:min-h-[420px] flex flex-col justify-between">
+    <div ref={containerRef} key={slide.id} className="min-h-[370px] sm:min-h-[400px] flex flex-col justify-between">
       <div>
         <div className="overflow-hidden">
           <p
             data-hero-eyebrow
-            className="text-xs font-semibold tracking-[0.14em] uppercase text-[#165DFF]"
+            className="text-xs font-semibold tracking-[0.16em] uppercase text-[#475569]"
           >
             {slide.eyebrow}
           </p>
@@ -95,12 +95,12 @@ export function HeroContent({ slide }: HeroContentProps) {
           delay={0.05}
           replayKey={slide.id}
           withUnderlineAccent
-          className="mt-4 font-display text-[2.15rem] sm:text-5xl xl:text-[3.6rem] font-extrabold tracking-[-0.035em] leading-[1.06] text-[#111111]"
+          className="mt-4 font-display text-[2.25rem] sm:text-5xl xl:text-[3.65rem] font-extrabold tracking-[-0.035em] leading-[1.06] text-[#090A0D]"
         />
 
         <p
           data-hero-desc
-          className="mt-5 text-base sm:text-lg text-[#444444] leading-relaxed max-w-xl"
+          className="mt-5 text-base sm:text-lg text-[#475569] leading-relaxed max-w-xl"
         >
           {slide.description}
         </p>
@@ -108,7 +108,7 @@ export function HeroContent({ slide }: HeroContentProps) {
         <div data-hero-ctas className="mt-7 flex flex-wrap items-center gap-3.5">
           <a
             href={slide.primaryCtaHref}
-            className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#18F26A] text-[#0A0E12] text-sm font-bold hover:bg-[#E2FF1A] active:scale-[0.98] transition-all whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#165DFF] shadow-xs"
+            className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg glossy-black text-sm font-semibold active:scale-[0.98] transition-all whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
           >
             <span>{slide.primaryCtaLabel}</span>
             <ArrowRight
@@ -119,7 +119,7 @@ export function HeroContent({ slide }: HeroContentProps) {
 
           <a
             href={slide.secondaryCtaHref}
-            className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-black/20 bg-white text-[#111111] text-sm font-semibold hover:border-[#165DFF] hover:text-[#165DFF] active:scale-[0.98] transition-all whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#165DFF]"
+            className="group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-black/15 bg-white text-[#090A0D] text-sm font-semibold hover:border-[#090A0D] active:scale-[0.98] transition-all whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
           >
             <span>{slide.secondaryCtaLabel}</span>
             <ArrowRight
@@ -130,12 +130,12 @@ export function HeroContent({ slide }: HeroContentProps) {
         </div>
       </div>
 
-      <div className="mt-7 pt-5 border-t border-black/10 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-[#4A4A4A]">
+      <div className="mt-7 pt-5 border-t border-black/10 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-[#334155]">
         {slide.highlights.map((item, idx) => (
           <div key={item} data-hero-check className="flex items-start gap-2">
             <Check
               className={`w-4 h-4 mt-0.5 shrink-0 ${
-                idx % 2 === 0 ? 'text-[#059669]' : 'text-[#165DFF]'
+                idx % 2 === 0 ? 'text-[#090A0D]' : 'text-[#1D4ED8]'
               }`}
               aria-hidden="true"
             />

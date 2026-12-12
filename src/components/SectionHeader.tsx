@@ -16,33 +16,33 @@ export function SectionHeader({
   highlightWord,
   description,
   dark = false,
-  eyebrowAccent = 'neon',
+  eyebrowAccent = 'blue',
 }: SectionHeaderProps) {
   const headerRef = useRef<HTMLDivElement | null>(null);
   const isBlue = eyebrowAccent === 'blue';
   const eyebrowColor = dark
     ? isBlue
-      ? 'text-[#38BDF8]'
-      : 'text-[#18F26A]'
+      ? 'text-[#93C5FD]'
+      : 'text-[#D6BE96]'
     : isBlue
-      ? 'text-[#0284C7]'
-      : 'text-[#04783A]';
-  const titleColor = dark ? 'text-white' : 'text-[#111111]';
-  const descColor = dark ? 'text-neutral-300' : 'text-[#4B5563]';
+      ? 'text-[#1D4ED8]'
+      : 'text-[#475569]';
+  const titleColor = dark ? 'text-white' : 'text-[#090A0D]';
+  const descColor = dark ? 'text-neutral-300' : 'text-[#475569]';
 
   const highlightGradient = dark
     ? isBlue
-      ? 'bg-gradient-to-r from-[#38BDF8] via-[#22D3EE] to-[#18F26A] bg-clip-text text-transparent'
-      : 'bg-gradient-to-r from-[#18F26A] via-[#22D3EE] to-[#E2FF1A] bg-clip-text text-transparent'
+      ? 'bg-gradient-to-r from-white via-[#BFDBFE] to-[#60A5FA] bg-clip-text text-transparent'
+      : 'bg-gradient-to-r from-[#F5E6C8] via-[#D6BE96] to-white bg-clip-text text-transparent'
     : isBlue
-      ? 'bg-gradient-to-r from-[#0284C7] via-[#06B6D4] to-[#059669] bg-clip-text text-transparent'
-      : 'bg-gradient-to-r from-[#059669] via-[#0891B2] to-[#165DFF] bg-clip-text text-transparent';
+      ? 'bg-gradient-to-r from-[#090A0D] via-[#1E3A8A] to-[#1D4ED8] bg-clip-text text-transparent'
+      : 'bg-gradient-to-r from-[#090A0D] via-[#334155] to-[#1E3A8A] bg-clip-text text-transparent';
 
   const barGradient = dark
-    ? 'bg-gradient-to-r from-[#18F26A] via-[#22D3EE] to-[#E2FF1A]'
+    ? 'bg-gradient-to-r from-white via-[#93C5FD] to-[#C5A46D]'
     : isBlue
-      ? 'bg-gradient-to-r from-[#165DFF] via-[#06B6D4] to-[#18F26A]'
-      : 'bg-gradient-to-r from-[#18F26A] via-[#06B6D4] to-[#165DFF]';
+      ? 'bg-gradient-to-r from-[#090A0D] via-[#1D4ED8] to-[#64748B]'
+      : 'bg-gradient-to-r from-[#090A0D] via-[#334155] to-[#9A7B4F]';
 
   useEffect(() => {
     const el = headerRef.current;
@@ -138,7 +138,7 @@ export function SectionHeader({
       <div className="overflow-hidden">
         <p
           data-sh-reveal
-          className={`text-xs font-semibold tracking-[0.14em] uppercase ${eyebrowColor}`}
+          className={`text-xs font-semibold tracking-[0.16em] uppercase ${eyebrowColor}`}
         >
           {eyebrow}
         </p>
@@ -154,7 +154,7 @@ export function SectionHeader({
       <div
         data-sh-bar
         aria-hidden="true"
-        className={`mt-4 h-[3px] w-16 rounded-full ${barGradient}`}
+        className={`mt-4 h-[2px] w-16 rounded-full ${barGradient}`}
       />
       {description ? (
         <div className="overflow-hidden">

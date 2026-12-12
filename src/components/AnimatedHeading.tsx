@@ -88,12 +88,12 @@ export function AnimatedHeading({
 
   const highlightClass =
     accentColor === 'blue'
-      ? 'bg-gradient-to-r from-[#059669] via-[#06B6D4] to-[#165DFF] bg-clip-text text-transparent'
-      : 'bg-gradient-to-r from-[#04783A] via-[#0D9488] to-[#0284C7] bg-clip-text text-transparent';
+      ? 'bg-gradient-to-r from-[#090A0D] via-[#1E3A8A] to-[#2563EB] bg-clip-text text-transparent'
+      : 'bg-gradient-to-r from-[#090A0D] via-[#334155] to-[#1D4ED8] bg-clip-text text-transparent';
   const darkHighlightClass =
     accentColor === 'blue'
-      ? 'bg-gradient-to-r from-[#38BDF8] via-[#22D3EE] to-[#18F26A] bg-clip-text text-transparent'
-      : 'bg-gradient-to-r from-[#18F26A] via-[#22D3EE] to-[#E2FF1A] bg-clip-text text-transparent';
+      ? 'bg-gradient-to-r from-white via-[#BFDBFE] to-[#93C5FD] bg-clip-text text-transparent'
+      : 'bg-gradient-to-r from-[#F5E6C8] via-[#D6BE96] to-white bg-clip-text text-transparent';
   const resolvedHighlight = className.includes('text-white') ? darkHighlightClass : highlightClass;
 
   const renderLineContent = (line: string) => {
@@ -114,7 +114,7 @@ export function AnimatedHeading({
             <span
               data-anim-underline
               aria-hidden="true"
-              className="block h-[3px] w-full rounded-full bg-gradient-to-r from-[#18F26A] via-[#22D3EE] to-[#E2FF1A] mt-0.5"
+              className="block h-[3px] w-full rounded-full bg-gradient-to-r from-[#090A0D] via-[#1D4ED8] to-[#94A3B8] mt-1"
             />
           ) : null}
         </span>

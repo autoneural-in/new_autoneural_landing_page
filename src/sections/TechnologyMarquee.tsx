@@ -4,7 +4,7 @@ import { SectionHeader } from '../components/SectionHeader';
 
 export function TechnologyMarquee() {
   return (
-    <section className="py-16 sm:py-20 bg-[#F3F7FC] border-b border-black/10 overflow-hidden">
+    <section className="py-16 sm:py-20 bg-[#F6F8FB] border-b border-black/10 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <SectionHeader
@@ -12,11 +12,10 @@ export function TechnologyMarquee() {
             eyebrowAccent="blue"
             title="Modern Architecture Across Every Layer."
             highlightWord="Every Layer."
-            description="Selected per project requirements across frontend interfaces, scalable backends, cloud infrastructure, and applied AI workflows."
+            description="Production-tested frontend, backend, cloud, and AI tooling tailored to your stack."
           />
-          <p className="text-xs text-[#595959] max-w-xs leading-relaxed">
-            Includes confirmed homepage capabilities (React, Next.js, LLMs, RAG, Voice AI, WhatsApp
-            Business &amp; APIs) alongside standard full-stack engineering tooling.
+          <p className="text-xs text-[#64748B] max-w-xs leading-relaxed">
+            React, Next.js, LLMs, RAG, Voice AI, WhatsApp API &amp; scalable cloud engineering.
           </p>
         </div>
       </div>
@@ -28,7 +27,7 @@ export function TechnologyMarquee() {
           return (
             <div key={row.id} className="marquee-track">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-2">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#595959]">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#64748B]">
                   {row.label}
                 </p>
               </div>
@@ -37,7 +36,7 @@ export function TechnologyMarquee() {
                   {[...row.items, ...row.items].map((tech, idx) => (
                     <div
                       key={`${row.id}-${tech.id}-${idx}`}
-                      className="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-white border border-black/10 hover:border-[#18F26A] shadow-2xs transition-colors shrink-0"
+                      className="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-white border border-black/10 hover:border-[#090A0D] shadow-2xs transition-colors shrink-0"
                     >
                       <span className="transition-transform duration-200 group-hover:scale-110">
                         <TechLogoIcon
@@ -46,7 +45,7 @@ export function TechnologyMarquee() {
                           color={tech.color}
                         />
                       </span>
-                      <span className="text-sm font-semibold text-[#111111] whitespace-nowrap">
+                      <span className="text-sm font-semibold text-[#090A0D] whitespace-nowrap">
                         {tech.name}
                       </span>
                     </div>

@@ -56,7 +56,7 @@ export const TECHNOLOGY_ROWS: TechRow[] = [
       { id: 'n8n', name: 'n8n', shortLabel: 'n8', color: '#FF6D5A' },
       { id: 'rest-apis', name: 'REST APIs', shortLabel: 'API', color: '#165DFF', confirmedOnHomepage: true },
       { id: 'webhooks', name: 'Webhooks', shortLabel: 'WH', color: '#7C3AED' },
-      { id: 'speech-ai', name: 'Speech AI', shortLabel: 'SP', color: '#04783A', confirmedOnHomepage: true },
+      { id: 'speech-ai', name: 'Speech AI', shortLabel: 'SP', color: '#059669', confirmedOnHomepage: true },
       { id: 'whatsapp', name: 'WhatsApp Business Platform', shortLabel: 'WA', color: '#25D366', confirmedOnHomepage: true },
       { id: 'twilio', name: 'Twilio', shortLabel: 'Tw', color: '#0263E0' },
       { id: 'razorpay', name: 'Razorpay', shortLabel: 'Rz', color: '#3395FF' },

@@ -17,11 +17,11 @@ export function Industries({ onEnquireService }: IndustriesProps) {
     <section id="industries" className="py-20 sm:py-24 bg-white border-b border-black/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          eyebrow="11 Industries We Build For"
+          eyebrow="11 Sectors Served"
           eyebrowAccent="blue"
-          title="Industry Workflows Solved With Practical Technology."
-          highlightWord="Practical Technology."
-          description="Select an industry below to inspect common operational bottlenecks, recommended architecture, and whether an outcome is a documented case study or an illustrative solution benefit."
+          title="Industry Workflows Solved With Precision."
+          highlightWord="With Precision."
+          description="Pick an industry to view the core bottleneck, solution stack, and real impact."
         />
 
         <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -35,10 +35,10 @@ export function Industries({ onEnquireService }: IndustriesProps) {
                   whileHover={{ x: selected ? 0 : 4 }}
                   whileTap={{ scale: 0.99 }}
                   onClick={() => setSelectedIndustryId(industry.id)}
-                  className={`w-full px-4 py-3 rounded-xl border text-left flex items-center justify-between gap-3 transition-colors cursor-pointer ${
+                  className={`w-full px-4 py-3 rounded-xl border text-left flex items-center justify-between gap-3 transition-all cursor-pointer ${
                     selected
-                      ? 'bg-[#111111] text-white border-[#111111]'
-                      : 'bg-[#F3F7FC] text-[#111111] border-black/10 hover:border-[#165DFF]'
+                      ? 'glossy-black text-white border-[#090A0D]'
+                      : 'bg-[#F6F8FB] text-[#090A0D] border-black/10 hover:border-[#090A0D]'
                   }`}
                 >
                   <span className="text-sm font-semibold">
@@ -47,10 +47,10 @@ export function Industries({ onEnquireService }: IndustriesProps) {
                   <span
                     className={`text-[11px] font-semibold whitespace-nowrap ${
                       selected
-                        ? 'text-[#E2FF1A]'
+                        ? 'text-[#D6BE96]'
                         : industry.caseStudyUrl
-                          ? 'text-[#04783A]'
-                          : 'text-[#6D28D9]'
+                          ? 'text-[#1D4ED8]'
+                          : 'text-[#64748B]'
                     }`}
                   >
                     {industry.caseStudyUrl ? 'Verified Case' : 'Blueprint'}
@@ -68,15 +68,15 @@ export function Industries({ onEnquireService }: IndustriesProps) {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -10 }}
                 transition={{ duration: 0.25, ease: [0.2, 0.8, 0.2, 1] }}
-                className="rounded-2xl bg-[#F3F7FC] border border-black/10 p-7 sm:p-10"
+                className="rounded-2xl bg-[#F6F8FB] border border-black/10 p-7 sm:p-10"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 pb-5 border-b border-black/10">
-                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#111111]">
+                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#090A0D]">
                     {activeIndustry.name}
                   </h3>
                   <span
-                    className={`text-xs font-semibold uppercase tracking-[0.1em] ${
-                      activeIndustry.caseStudyUrl ? 'text-[#04783A]' : 'text-[#6D28D9]'
+                    className={`text-xs font-semibold uppercase tracking-[0.12em] ${
+                      activeIndustry.caseStudyUrl ? 'text-[#1D4ED8]' : 'text-[#64748B]'
                     }`}
                   >
                     {activeIndustry.benefitLabel}
@@ -85,19 +85,19 @@ export function Industries({ onEnquireService }: IndustriesProps) {
 
                 <div className="mt-6 space-y-6">
                   <div>
-                    <h4 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#595959]">
-                      Operational Challenge
+                    <h4 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#64748B]">
+                      Bottleneck
                     </h4>
-                    <p className="mt-2 text-base text-[#111111] leading-relaxed">
+                    <p className="mt-2 text-base text-[#090A0D] leading-relaxed">
                       {activeIndustry.challenge}
                     </p>
                   </div>
 
                   <div>
-                    <h4 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#595959]">
-                      Relevant Technology Solution
+                    <h4 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#64748B]">
+                      Architecture
                     </h4>
-                    <p className="mt-2 text-base text-[#333333] leading-relaxed">
+                    <p className="mt-2 text-base text-[#334155] leading-relaxed">
                       {activeIndustry.solution}
                     </p>
                   </div>
@@ -105,14 +105,18 @@ export function Industries({ onEnquireService }: IndustriesProps) {
                   <div
                     className={`rounded-xl border p-5 ${
                       activeIndustry.caseStudyUrl
-                        ? 'bg-[#E7FFF0] border-[#18F26A]/45'
-                        : 'bg-[#FCFFE0] border-[#C6E600]/55'
+                        ? 'glossy-black border-white/15 text-white'
+                        : 'bg-white border-black/12 text-[#090A0D]'
                     }`}
                   >
-                    <h4 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#111111]">
+                    <h4
+                      className={`text-xs font-semibold uppercase tracking-[0.12em] ${
+                        activeIndustry.caseStudyUrl ? 'text-[#D6BE96]' : 'text-[#1D4ED8]'
+                      }`}
+                    >
                       {activeIndustry.benefitLabel}
                     </h4>
-                    <p className="mt-1.5 text-sm sm:text-base font-semibold text-[#111111]">
+                    <p className="mt-1.5 text-sm sm:text-base font-semibold">
                       {activeIndustry.benefitText}
                     </p>
                   </div>
@@ -122,9 +126,9 @@ export function Industries({ onEnquireService }: IndustriesProps) {
                   <button
                     type="button"
                     onClick={() => onEnquireService(activeIndustry.recommendedService)}
-                    className="group inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#18F26A] text-[#0A0E12] text-sm font-bold hover:bg-[#E2FF1A] transition-colors cursor-pointer shadow-xs"
+                    className="group inline-flex items-center gap-2 px-5 py-3 rounded-lg glossy-black text-sm font-semibold transition-all cursor-pointer"
                   >
-                    <span>Discuss {activeIndustry.name} Solution</span>
+                    <span>Discuss {activeIndustry.name}</span>
                     <ArrowRight
                       className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1"
                       aria-hidden="true"
@@ -136,9 +140,9 @@ export function Industries({ onEnquireService }: IndustriesProps) {
                       href={activeIndustry.caseStudyUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-3 rounded-lg bg-white border border-black/15 text-sm font-semibold text-[#111111] hover:border-[#165DFF] hover:text-[#165DFF] transition-colors"
+                      className="inline-flex items-center gap-1.5 px-4 py-3 rounded-lg bg-white border border-black/15 text-sm font-semibold text-[#090A0D] hover:border-[#090A0D] transition-colors"
                     >
-                      <span>View Documented Case Study</span>
+                      <span>View Case Study</span>
                       <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                     </a>
                   ) : null}

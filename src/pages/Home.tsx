@@ -44,7 +44,7 @@ export function Home() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F3F7FC] text-[#111111]">
+    <div className="min-h-screen flex flex-col bg-[#F6F8FB] text-[#090A0D]">
       <Navbar onSelectServiceCategory={handleNavbarCategorySelect} />
 
       <main className="flex-1">

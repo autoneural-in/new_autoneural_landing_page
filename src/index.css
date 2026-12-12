@@ -3,23 +3,21 @@
 @theme {
   --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --color-ivory: #F3F7FC;
-  --color-ink: #111111;
-  --color-charcoal: #242424;
-  --color-neon-green: #18F26A;
-  --color-neon-yellow: #E2FF1A;
-  --color-neon-blue: #165DFF;
-  --color-electric-blue: #2878FF;
-  --color-soft-green: #E7FFF0;
-  --color-soft-yellow: #FCFFE0;
-  --color-soft-blue: #EEF3FF;
+  --color-ivory: #F6F8FB;
+  --color-ink: #090A0D;
+  --color-charcoal: #1E2128;
+  --color-obsidian: #090A0D;
+  --color-cobalt: #1D4ED8;
+  --color-champagne: #B5925B;
+  --color-soft-slate: #EFF3F8;
+  --color-soft-cobalt: #EFF4FF;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: #F3F7FC;
-    color: #111111;
+    background-color: #F6F8FB;
+    color: #090A0D;
     scroll-padding-top: 84px;
     scroll-behavior: smooth;
   }
@@ -29,11 +27,27 @@
   }
 }
 
+/* Sharp glossy obsidian black surface with crisp top specular edge */
+.glossy-black {
+  background: linear-gradient(160deg, #232730 0%, #090A0D 46%, #14171D 100%);
+  color: #FFFFFF;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 10px 24px -10px rgba(9, 10, 13, 0.45);
+}
+
+.glossy-black:hover {
+  background: linear-gradient(160deg, #2B303B 0%, #101218 48%, #1A1E26 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 14px 28px -10px rgba(9, 10, 13, 0.55);
+}
+
 .ahex-grid-backdrop {
   background-image:
-    linear-gradient(to right, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(17, 17, 17, 0.04) 1px, transparent 1px);
-  background-size: 38px 38px;
+    linear-gradient(to right, rgba(9, 10, 13, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 10, 13, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
 }
 
 @keyframes marquee-left {
@@ -142,14 +156,14 @@
 @keyframes hb-pulse-ring {
   0% {
     transform: scale(0.95);
-    opacity: 0.55;
+    opacity: 0.45;
   }
   70% {
-    transform: scale(1.22);
+    transform: scale(1.2);
     opacity: 0;
   }
   100% {
-    transform: scale(1.22);
+    transform: scale(1.2);
     opacity: 0;
   }
 }
@@ -187,7 +201,7 @@
 }
 
 .hb-shimmer {
-  background: linear-gradient(90deg, rgba(22, 93, 255, 0.1) 0%, rgba(24, 242, 106, 0.25) 45%, rgba(226, 255, 26, 0.2) 90%);
+  background: linear-gradient(90deg, rgba(9, 10, 13, 0.08) 0%, rgba(29, 78, 216, 0.28) 50%, rgba(9, 10, 13, 0.14) 100%);
   background-size: 200% 100%;
   animation: hb-shimmer-line 2.6s linear infinite;
 }

@@ -18,10 +18,12 @@ export interface EnquiryPopupScheduleState {
   isOpen: boolean;
   isSubmitted: boolean;
   isMuted: boolean;
+  hasShownOnce?: boolean;
   isInteractingWithContact: boolean;
 }
 
 export function shouldTriggerEnquiryPopup(state: EnquiryPopupScheduleState): boolean {
+  if (state.hasShownOnce) return false;
   if (state.isOpen) return false;
   if (state.isSubmitted) return false;
   if (state.isMuted) return false;

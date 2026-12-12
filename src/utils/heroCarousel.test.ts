@@ -16,12 +16,13 @@ test('carousel navigation wraps cleanly forward and backward', () => {
   assert.equal(formatSlideCounter(3, 4), '04 / 04');
 });
 
-test('enquiry popup eligibility respects open, submitted, muted, and contact focus states', () => {
+test('enquiry popup eligibility triggers at most once and respects open, submitted, muted, and contact focus states', () => {
   assert.equal(
     shouldTriggerEnquiryPopup({
       isOpen: false,
       isSubmitted: false,
       isMuted: false,
+      hasShownOnce: false,
       isInteractingWithContact: false,
     }),
     true
@@ -29,9 +30,21 @@ test('enquiry popup eligibility respects open, submitted, muted, and contact foc
 
   assert.equal(
     shouldTriggerEnquiryPopup({
+      isOpen: false,
+      isSubmitted: false,
+      isMuted: false,
+      hasShownOnce: true,
+      isInteractingWithContact: false,
+    }),
+    false
+  );
+
+  assert.equal(
+    shouldTriggerEnquiryPopup({
       isOpen: true,
       isSubmitted: false,
       isMuted: false,
+      hasShownOnce: false,
       isInteractingWithContact: false,
     }),
     false
@@ -42,6 +55,7 @@ test('enquiry popup eligibility respects open, submitted, muted, and contact foc
       isOpen: false,
       isSubmitted: true,
       isMuted: false,
+      hasShownOnce: false,
       isInteractingWithContact: false,
     }),
     false
@@ -52,6 +66,7 @@ test('enquiry popup eligibility respects open, submitted, muted, and contact foc
       isOpen: false,
       isSubmitted: false,
       isMuted: true,
+      hasShownOnce: false,
       isInteractingWithContact: false,
     }),
     false
@@ -62,6 +77,7 @@ test('enquiry popup eligibility respects open, submitted, muted, and contact foc
       isOpen: false,
       isSubmitted: false,
       isMuted: false,
+      hasShownOnce: false,
       isInteractingWithContact: true,
     }),
     false

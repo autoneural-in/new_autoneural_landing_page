@@ -26,92 +26,92 @@ const SOLUTION_PILLARS: SolutionPillar[] = [
   {
     id: 'ai-agents',
     label: 'AI Agents & Automation',
-    title: 'AI Agents & Intelligent Automation',
+    title: 'AI Agents & Automation',
     description:
-      'Conversational voice and WhatsApp agents grounded in your approved knowledge sources, paired with document extraction and multi-step business workflows.',
+      'Voice and WhatsApp agents grounded in your docs—automating support, orders, and invoice workflows.',
     imageUrl: COMPANY_INFO.homepageAssets.aiAgent,
     imageAlt: 'AI agent workflow and conversational automation visualization',
     serviceTarget: 'AI Agent Development',
     capabilities: [
-      'Inbound AI voice qualification & appointment booking',
-      'Bilingual WhatsApp Business dealer & support assistants',
-      'Automated invoice OCR & purchase-order reconciliation',
+      '24/7 AI voice qualification & booking',
+      'Bilingual WhatsApp dealer bots synced to ERP',
+      'Automated invoice OCR & PO matching',
     ],
     workflowDemo: {
-      heading: 'Operational Workflow Blueprint',
+      heading: 'Operational Blueprint',
       rows: [
-        { label: 'Channel', value: 'Voice Call · WhatsApp Business · Email' },
-        { label: 'Knowledge Source', value: 'Approved Docs · Live ERP Stock · CRM' },
-        { label: 'Escalation Rule', value: 'High-value orders & exceptions routed to team' },
+        { label: 'Channel', value: 'Voice · WhatsApp Business · Email' },
+        { label: 'Knowledge', value: 'Approved Docs · Live ERP · CRM' },
+        { label: 'Escalation', value: 'High-value deals routed to your team' },
       ],
     },
   },
   {
     id: 'saas-software',
     label: 'Custom Software & SaaS',
-    title: 'Custom Software & SaaS Products',
+    title: 'Custom Software & SaaS',
     description:
-      'Multi-tenant SaaS platforms, customer portals, and offline-capable operational applications built from product discovery through production launch.',
+      'Multi-tenant SaaS products, client portals, and offline field apps built from discovery to launch.',
     imageUrl: COMPANY_INFO.homepageAssets.saas,
     imageAlt: 'SaaS product interface and engineering workspace',
     serviceTarget: 'SaaS Product Development',
     capabilities: [
-      'POC & MVP validation with scalable clean architecture',
-      'Tenant-aware SaaS foundations & subscription billing',
-      'Shop-floor & field inspection portals with offline sync',
+      'MVP validation & scalable architecture',
+      'Tenant-aware SaaS & billing workflows',
+      'Offline-first shop-floor & field portals',
     ],
     workflowDemo: {
-      heading: 'Product Architecture Blueprint',
+      heading: 'Product Blueprint',
       rows: [
-        { label: 'Application Tier', value: 'React / Next.js · TypeScript · Mobile Web' },
-        { label: 'Platform Controls', value: 'Role-based access · Audit trails · REST APIs' },
-        { label: 'Release Cadence', value: 'CI/CD pipelines · Automated QA validation' },
+        { label: 'Frontend', value: 'React / Next.js · TypeScript' },
+        { label: 'Security', value: 'Role access · Audit trails · APIs' },
+        { label: 'Delivery', value: 'CI/CD pipelines · Automated QA' },
       ],
     },
   },
   {
     id: 'crm-erp',
     label: 'CRM, ERP & Systems',
-    title: 'CRM, ERP & Connected Business Systems',
+    title: 'CRM, ERP & Connected Systems',
     description:
-      'Replace disconnected spreadsheets with unified CRM lead pipelines and custom ERP modules connecting inventory, procurement, orders, and accounts.',
+      'Replace fragmented spreadsheets with unified CRM lead routing and custom ERP inventory cores.',
     imageUrl: COMPANY_INFO.homepageAssets.developers,
     imageAlt: 'Software engineers building connected CRM and ERP platforms',
     serviceTarget: 'CRM Development',
     capabilities: [
-      'Omnichannel lead capture across site, portals & Instagram',
-      'Automated scoring & sub-minute sales advisor assignment',
-      'Unified stock, purchase, order & accounting synchronization',
+      'Omnichannel lead capture across web & social',
+      'Automated scoring & sub-minute routing',
+      'Unified stock, purchase, GST & billing',
     ],
     workflowDemo: {
-      heading: 'Connected System Blueprint',
+      heading: 'System Blueprint',
       rows: [
-        { label: 'Lead Intake', value: 'Website Forms · Property Portals · Social' },
-        { label: 'ERP Core', value: 'Inventory · Purchase Orders · Billing · Staff' },
-        { label: 'Outcome Focus', value: 'Faster lead response & clean operational handoffs' },
+        { label: 'Intake', value: 'Website · Portals · Instagram' },
+        { label: 'ERP Core', value: 'Inventory · Orders · Billing · Staff' },
+        { label: 'Outcome', value: 'Faster responses & zero data silos' },
       ],
     },
   },
   {
     id: 'data-growth',
     label: 'Data & Digital Growth',
-    title: 'Data, Intelligence & Digital Growth',
+    title: 'Data, BI & Digital Growth',
     description:
-      'Consolidate operational metrics into real-time KPI screens while strengthening search, generative-engine visibility (GEO/AEO), and lead acquisition.',
+      'Live executive KPI dashboards paired with technical SEO, AI search (GEO/AEO), and paid growth.',
     imageUrl: COMPANY_INFO.homepageAssets.planning,
     imageAlt: 'Analytics and growth planning session',
     serviceTarget: 'Data & Analytics',
     capabilities: [
-      'Automated data pipelines replacing manual morning reports',
-      'Executive shipment, finance & sales KPI dashboards',
-      'Technical SEO, structured schema & performance marketing',
+      'Automated data pipelines replacing manual reports',
+      'Live shipment, finance & sales KPI screens',
+      'Technical SEO, GEO/AEO & tracked campaigns',
     ],
     workflowDemo: {
-      heading: 'Intelligence & Growth Blueprint',
+      heading: 'Growth Blueprint',
       rows: [
-        { label: 'Data Layer', value: 'Automated ETL · PostgreSQL · BI Dashboards' },
-        { label: 'Visibility Engine', value: 'Technical SEO · GEO & AEO Structured Data' },
-        { label: 'Decision Loop', value: 'Single operational screen for leadership teams' },
+        { label: 'Data', value: 'Automated ETL · PostgreSQL · BI' },
+        { label: 'Search', value: 'Technical SEO · GEO & AEO Schema' },
+        { label: 'Decision', value: 'Single operational truth for leaders' },
       ],
     },
   },
@@ -168,7 +168,7 @@ export function Solutions({ onEnquireService }: SolutionsProps) {
           eyebrowAccent="blue"
           title="Beyond Services. Real Business Systems."
           highlightWord="Real Business Systems."
-          description="Automatically cycles through our four core capability pillars—or click any pillar to inspect how AutoNeural combines engineering, automation, and analytics."
+          description="Auto-cycles across our four core systems—or click any tab to inspect."
         />
 
         <ScrollReveal
@@ -193,11 +193,11 @@ export function Solutions({ onEnquireService }: SolutionsProps) {
                   onClick={() => setSelectedId(pillar.id)}
                   className={`relative overflow-hidden flex items-center gap-3 px-4 py-3.5 rounded-xl border text-left transition-all duration-200 cursor-pointer ${
                     active
-                      ? 'bg-[#111111] text-white border-[#111111] shadow-sm'
-                      : 'bg-[#F3F7FC] text-[#111111] border-black/10 hover:border-[#18F26A] hover:-translate-y-0.5'
+                      ? 'glossy-black text-white border-[#090A0D]'
+                      : 'bg-[#F6F8FB] text-[#090A0D] border-black/10 hover:border-[#090A0D] hover:-translate-y-0.5'
                   }`}
                 >
-                  <span className={active ? 'text-[#18F26A]' : 'text-[#165DFF]'}>
+                  <span className={active ? 'text-[#D6BE96]' : 'text-[#1D4ED8]'}>
                     {renderIcon(pillar.id)}
                   </span>
                   <span className="text-sm font-semibold whitespace-nowrap truncate">
@@ -214,7 +214,7 @@ export function Solutions({ onEnquireService }: SolutionsProps) {
                         ease: 'linear',
                       }}
                       style={{ transformOrigin: 'left' }}
-                      className="absolute bottom-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#18F26A] via-[#06B6D4] to-[#E2FF1A]"
+                      className="absolute bottom-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#D6BE96] via-white to-[#93C5FD]"
                     />
                   ) : null}
                 </button>
@@ -223,7 +223,7 @@ export function Solutions({ onEnquireService }: SolutionsProps) {
           </div>
         </ScrollReveal>
 
-        <div className="mt-8 rounded-2xl bg-[#F3F7FC] border border-black/10 overflow-hidden">
+        <div className="mt-8 rounded-2xl bg-[#F6F8FB] border border-black/10 overflow-hidden">
           <AnimatePresence mode="wait">
             <motion.div
               key={current.id}
@@ -245,24 +245,24 @@ export function Solutions({ onEnquireService }: SolutionsProps) {
 
               <div className="lg:col-span-6 p-7 sm:p-10 flex flex-col justify-between gap-6">
                 <div>
-                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#111111]">
+                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#090A0D]">
                     {current.title}
                   </h3>
-                  <p className="mt-3 text-sm sm:text-base text-[#4A4A4A] leading-relaxed">
+                  <p className="mt-3 text-sm sm:text-base text-[#475569] leading-relaxed">
                     {current.description}
                   </p>
 
                   <ul className="mt-6 space-y-2.5">
                     {current.capabilities.map((cap) => (
-                      <li key={cap} className="flex items-start gap-2.5 text-sm text-[#242424]">
-                        <span className="text-[#04783A] font-bold mt-0.5">·</span>
+                      <li key={cap} className="flex items-start gap-2.5 text-sm text-[#1E293B]">
+                        <span className="text-[#090A0D] font-bold mt-0.5">·</span>
                         <span>{cap}</span>
                       </li>
                     ))}
                   </ul>
 
                   <div className="mt-6 rounded-xl bg-white border border-black/10 p-4">
-                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#0284C7]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#1D4ED8]">
                       {current.workflowDemo.heading}
                     </p>
                     <dl className="mt-3 space-y-2">
@@ -271,8 +271,8 @@ export function Solutions({ onEnquireService }: SolutionsProps) {
                           key={row.label}
                           className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs border-t border-black/5 pt-2 first:border-t-0 first:pt-0"
                         >
-                          <dt className="font-semibold text-[#595959]">{row.label}</dt>
-                          <dd className="font-medium text-[#111111]">{row.value}</dd>
+                          <dt className="font-semibold text-[#64748B]">{row.label}</dt>
+                          <dd className="font-medium text-[#090A0D]">{row.value}</dd>
                         </div>
                       ))}
                     </dl>
@@ -283,7 +283,7 @@ export function Solutions({ onEnquireService }: SolutionsProps) {
                   <button
                     type="button"
                     onClick={() => onEnquireService(current.serviceTarget)}
-                    className="group inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#18F26A] text-[#0A0E12] text-sm font-bold hover:bg-[#E2FF1A] transition-colors cursor-pointer shadow-xs"
+                    className="group inline-flex items-center gap-2 px-5 py-3 rounded-lg glossy-black text-sm font-semibold transition-all cursor-pointer"
                   >
                     <span>Discuss {current.label}</span>
                     <ArrowRight
